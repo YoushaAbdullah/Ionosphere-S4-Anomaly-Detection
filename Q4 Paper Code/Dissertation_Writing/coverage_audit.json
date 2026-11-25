@@ -1,0 +1,33 @@
+{
+  "scope": "Structural documentation checks, not scientific or institutional certification",
+  "source_pdf_pages": 78,
+  "source_bookmarks": 115,
+  "guide_approx_words": 9917,
+  "checks": {
+    "all_115_bookmarks_in_heading_register": true,
+    "seven_chapter_source_bookmarks": true,
+    "eight_appendix_source_bookmarks": true,
+    "figure_roles_1_through_16": true,
+    "table_roles_1_through_31": true,
+    "appendix_functions_A_through_H": true,
+    "appendix_H_four_subsections": true,
+    "root_router_links_guide": true,
+    "source_sha_matches": true,
+    "source_pdf_ignored": true,
+    "source_extract_ignored": true,
+    "no_nested_agent_entrypoint": true,
+    "all_checked_markdown_local_links_resolve": true
+  },
+  "missing_links": [],
+  "manual_review": "All source pages read as extracted text; 12 representative pages visually inspected using two contact sheets. Not a full per-page typography inspection.",
+  "not_changed": [
+    "experiment code",
+    "model configuration",
+    "archived outputs",
+    "journal manuscript"
+  ],
+  "limitations": [
+    "Detailed prose rules are interpretive and require human review; count checks do not prove semantic completeness.",
+    "Official owner institution template and rubric not verified by the supplied example."
+  ]
+}

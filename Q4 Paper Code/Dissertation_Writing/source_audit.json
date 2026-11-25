@@ -1,0 +1,228 @@
+{
+  "source_filename": "FINAL.pdf",
+  "source_title": "Small Language Models for Healthcare",
+  "source_author_as_printed": "Zehaab Ahmad",
+  "source_institution_as_printed": "University of Liverpool",
+  "sha256": "7e721b3fcd440c0c0033fe6aa9e4f6a15f019fae6e5145a45343c640c9d20e4d",
+  "bytes": 2973556,
+  "pdf_pages": 78,
+  "bookmark_count": 115,
+  "metadata_as_stored": {
+    "format": "PDF 1.3",
+    "title": "",
+    "author": "python-docx",
+    "subject": "",
+    "keywords": "",
+    "creator": "Microsoft Word",
+    "producer": "iOS Version 26.4.2 (Build 23E261) Quartz PDFContext",
+    "creationDate": "D:20260917233916Z00'00'",
+    "modDate": "D:20260917233916Z00'00'",
+    "trapped": "",
+    "encryption": null
+  },
+  "page_sizes_points": [
+    [
+      595.25,
+      842.0
+    ]
+  ],
+  "counts_checked_against_lists": {
+    "chapters": 7,
+    "appendices": 8,
+    "figures": 16,
+    "tables": 31,
+    "bibliography_entries": 52
+  },
+  "abstract_including_heading_and_keywords_approx_words": 414,
+  "font_characters": [
+    {
+      "font": "Calibri",
+      "size_points": 11.0,
+      "characters": 130823
+    },
+    {
+      "font": "Calibri",
+      "size_points": 8.0,
+      "characters": 25082
+    },
+    {
+      "font": "Calibri",
+      "size_points": 8.5,
+      "characters": 21319
+    },
+    {
+      "font": "Calibri-Bold",
+      "size_points": 11.0,
+      "characters": 2698
+    },
+    {
+      "font": "Calibri-Bold",
+      "size_points": 9.0,
+      "characters": 2676
+    },
+    {
+      "font": "Calibri-Bold",
+      "size_points": 12.5,
+      "characters": 2289
+    },
+    {
+      "font": "Calibri-Italic",
+      "size_points": 9.0,
+      "characters": 1560
+    },
+    {
+      "font": "Calibri-Bold",
+      "size_points": 11.5,
+      "characters": 1530
+    },
+    {
+      "font": "Calibri",
+      "size_points": 9.0,
+      "characters": 1522
+    },
+    {
+      "font": "Calibri-Bold",
+      "size_points": 8.0,
+      "characters": 1252
+    },
+    {
+      "font": "Calibri-Bold",
+      "size_points": 8.5,
+      "characters": 830
+    },
+    {
+      "font": "Calibri-Bold",
+      "size_points": 15.0,
+      "characters": 725
+    },
+    {
+      "font": "Calibri",
+      "size_points": 7.5,
+      "characters": 575
+    },
+    {
+      "font": "Calibri-Bold",
+      "size_points": 7.5,
+      "characters": 153
+    },
+    {
+      "font": "Cambria",
+      "size_points": 12.0,
+      "characters": 127
+    },
+    {
+      "font": "Calibri-Bold",
+      "size_points": 22.0,
+      "characters": 38
+    },
+    {
+      "font": "ArialMT",
+      "size_points": 11.0,
+      "characters": 35
+    },
+    {
+      "font": "Calibri",
+      "size_points": 4.0,
+      "characters": 31
+    },
+    {
+      "font": "Helvetica",
+      "size_points": 9.0,
+      "characters": 10
+    },
+    {
+      "font": "Calibri-Italic",
+      "size_points": 13.0,
+      "characters": 5
+    },
+    {
+      "font": "Calibri-Italic",
+      "size_points": 11.0,
+      "characters": 2
+    },
+    {
+      "font": "Calibri",
+      "size_points": 22.0,
+      "characters": 1
+    }
+  ],
+  "section_profile": [
+    {
+      "section": "Front matter",
+      "pdf_first": 1,
+      "pdf_last": 10,
+      "pages": 10,
+      "approx_extracted_words": 1960
+    },
+    {
+      "section": "Introduction",
+      "pdf_first": 11,
+      "pdf_last": 15,
+      "pages": 5,
+      "approx_extracted_words": 1800
+    },
+    {
+      "section": "Design",
+      "pdf_first": 16,
+      "pdf_last": 23,
+      "pages": 8,
+      "approx_extracted_words": 3372
+    },
+    {
+      "section": "Implementation",
+      "pdf_first": 24,
+      "pdf_last": 33,
+      "pages": 10,
+      "approx_extracted_words": 3244
+    },
+    {
+      "section": "Experimental Results",
+      "pdf_first": 34,
+      "pdf_last": 43,
+      "pages": 10,
+      "approx_extracted_words": 2828
+    },
+    {
+      "section": "Analysis and Discussion",
+      "pdf_first": 44,
+      "pdf_last": 53,
+      "pages": 10,
+      "approx_extracted_words": 4649
+    },
+    {
+      "section": "Conclusion and Future Work",
+      "pdf_first": 54,
+      "pdf_last": 57,
+      "pages": 4,
+      "approx_extracted_words": 1749
+    },
+    {
+      "section": "BCS Project Criteria and Self Reflection",
+      "pdf_first": 58,
+      "pdf_last": 61,
+      "pages": 4,
+      "approx_extracted_words": 1937
+    },
+    {
+      "section": "Bibliography",
+      "pdf_first": 62,
+      "pdf_last": 65,
+      "pages": 4,
+      "approx_extracted_words": 1657
+    },
+    {
+      "section": "Appendices",
+      "pdf_first": 66,
+      "pdf_last": 78,
+      "pages": 13,
+      "approx_extracted_words": 3502
+    }
+  ],
+  "measurement_limits": [
+    "PDF text extraction is not Word paragraph metadata.",
+    "Word counts include headings, tables, captions and page numbers.",
+    "Font counts weight extracted characters, not paragraphs.",
+    "Page geometry and visible text positions do not establish university margin rules.",
+    "Structural counts do not establish scientific correctness or institutional acceptance."
+  ]
+}

@@ -1,0 +1,692 @@
+[
+  {
+    "level": 1,
+    "title": "Student Declaration",
+    "pdf_page": 2,
+    "printed_page": null
+  },
+  {
+    "level": 1,
+    "title": "Acknowledgments",
+    "pdf_page": 3,
+    "printed_page": null
+  },
+  {
+    "level": 1,
+    "title": "Abstract",
+    "pdf_page": 4,
+    "printed_page": 1
+  },
+  {
+    "level": 1,
+    "title": "Statement of Ethical Compliance",
+    "pdf_page": 5,
+    "printed_page": 2
+  },
+  {
+    "level": 1,
+    "title": "Chapter 1. Introduction",
+    "pdf_page": 11,
+    "printed_page": 8
+  },
+  {
+    "level": 2,
+    "title": "1.1 Context and motivation",
+    "pdf_page": 11,
+    "printed_page": 8
+  },
+  {
+    "level": 2,
+    "title": "1.2 Problem statement and hypothesis",
+    "pdf_page": 12,
+    "printed_page": 9
+  },
+  {
+    "level": 2,
+    "title": "1.3 Aim, objectives and research questions",
+    "pdf_page": 12,
+    "printed_page": 9
+  },
+  {
+    "level": 3,
+    "title": "1.3.1 Aim",
+    "pdf_page": 12,
+    "printed_page": 9
+  },
+  {
+    "level": 3,
+    "title": "1.3.2 Objectives and research questions",
+    "pdf_page": 12,
+    "printed_page": 9
+  },
+  {
+    "level": 2,
+    "title": "1.4 Approach in brief",
+    "pdf_page": 13,
+    "printed_page": 10
+  },
+  {
+    "level": 2,
+    "title": "1.5 Contributions",
+    "pdf_page": 14,
+    "printed_page": 11
+  },
+  {
+    "level": 2,
+    "title": "1.6 Outcomes",
+    "pdf_page": 14,
+    "printed_page": 11
+  },
+  {
+    "level": 2,
+    "title": "1.7 Dissertation structure",
+    "pdf_page": 14,
+    "printed_page": 11
+  },
+  {
+    "level": 1,
+    "title": "Chapter 2. Design",
+    "pdf_page": 16,
+    "printed_page": 13
+  },
+  {
+    "level": 2,
+    "title": "2.1 Research design and positioning",
+    "pdf_page": 16,
+    "printed_page": 13
+  },
+  {
+    "level": 2,
+    "title": "2.2 Technical background relevant to the design",
+    "pdf_page": 16,
+    "printed_page": 13
+  },
+  {
+    "level": 3,
+    "title": "2.2.1 Scale, domain adaptation and task adaptation",
+    "pdf_page": 16,
+    "printed_page": 13
+  },
+  {
+    "level": 3,
+    "title": "2.2.2 Parameter efficient fine-tuning",
+    "pdf_page": 17,
+    "printed_page": 14
+  },
+  {
+    "level": 3,
+    "title": "2.2.3 BERT for extractive question answering",
+    "pdf_page": 17,
+    "printed_page": 14
+  },
+  {
+    "level": 3,
+    "title": "2.2.4 MedS³, process supervision and best-of-N selection",
+    "pdf_page": 17,
+    "printed_page": 14
+  },
+  {
+    "level": 2,
+    "title": "2.3 Study A design",
+    "pdf_page": 18,
+    "printed_page": 15
+  },
+  {
+    "level": 3,
+    "title": "2.3.1 Data, sampling and scope",
+    "pdf_page": 18,
+    "printed_page": 15
+  },
+  {
+    "level": 3,
+    "title": "2.3.2 Controlled comparison of policy and backbone",
+    "pdf_page": 18,
+    "printed_page": 15
+  },
+  {
+    "level": 3,
+    "title": "2.3.3 Best-of-eight design and the majority-vote control",
+    "pdf_page": 19,
+    "printed_page": 16
+  },
+  {
+    "level": 3,
+    "title": "2.3.4 Released trajectory analysis",
+    "pdf_page": 19,
+    "printed_page": 16
+  },
+  {
+    "level": 2,
+    "title": "2.4 Study B design",
+    "pdf_page": 20,
+    "printed_page": 17
+  },
+  {
+    "level": 3,
+    "title": "2.4.1 Task definition and metrics",
+    "pdf_page": 20,
+    "printed_page": 17
+  },
+  {
+    "level": 3,
+    "title": "2.4.2 Comparator ladder",
+    "pdf_page": 20,
+    "printed_page": 17
+  },
+  {
+    "level": 3,
+    "title": "2.4.3 Split strategy and known leakage exposure",
+    "pdf_page": 20,
+    "printed_page": 17
+  },
+  {
+    "level": 2,
+    "title": "2.5 Evaluation and statistical design",
+    "pdf_page": 21,
+    "printed_page": 18
+  },
+  {
+    "level": 2,
+    "title": "2.6 Experimental requirements and traceability",
+    "pdf_page": 21,
+    "printed_page": 18
+  },
+  {
+    "level": 2,
+    "title": "2.7 Ethical, privacy and safety design",
+    "pdf_page": 22,
+    "printed_page": 19
+  },
+  {
+    "level": 2,
+    "title": "2.8 Design trade-offs and artefact reuse",
+    "pdf_page": 23,
+    "printed_page": 20
+  },
+  {
+    "level": 1,
+    "title": "Chapter 3. Implementation",
+    "pdf_page": 24,
+    "printed_page": 21
+  },
+  {
+    "level": 2,
+    "title": "3.1 Development environment and reproducibility",
+    "pdf_page": 24,
+    "printed_page": 21
+  },
+  {
+    "level": 2,
+    "title": "3.2 MedS³ policy and backbone inference",
+    "pdf_page": 24,
+    "printed_page": 21
+  },
+  {
+    "level": 3,
+    "title": "3.2.1 Checkpoint verification and a corrected assumption",
+    "pdf_page": 25,
+    "printed_page": 22
+  },
+  {
+    "level": 3,
+    "title": "3.2.2 Prompting, decoding and answer parsing",
+    "pdf_page": 25,
+    "printed_page": 22
+  },
+  {
+    "level": 2,
+    "title": "3.3 Paired comparison implementation",
+    "pdf_page": 25,
+    "printed_page": 22
+  },
+  {
+    "level": 2,
+    "title": "3.4 Majority voting and PRM best-of-eight",
+    "pdf_page": 26,
+    "printed_page": 23
+  },
+  {
+    "level": 2,
+    "title": "3.5 Pressure ulcer dataset construction",
+    "pdf_page": 26,
+    "printed_page": 23
+  },
+  {
+    "level": 3,
+    "title": "3.5.1 Corpus",
+    "pdf_page": 26,
+    "printed_page": 23
+  },
+  {
+    "level": 3,
+    "title": "3.5.2 Three generation designs",
+    "pdf_page": 27,
+    "printed_page": 24
+  },
+  {
+    "level": 2,
+    "title": "3.6 Reused artefacts, frozen splits and a serialization defect",
+    "pdf_page": 28,
+    "printed_page": 25
+  },
+  {
+    "level": 2,
+    "title": "3.7 BERT fine tuning and answer post-processing",
+    "pdf_page": 29,
+    "printed_page": 26
+  },
+  {
+    "level": 2,
+    "title": "3.8 Baseline harness",
+    "pdf_page": 30,
+    "printed_page": 27
+  },
+  {
+    "level": 2,
+    "title": "3.9 Error analysis implementation",
+    "pdf_page": 30,
+    "printed_page": 27
+  },
+  {
+    "level": 2,
+    "title": "3.10 Problems encountered and how the implementation changed",
+    "pdf_page": 30,
+    "printed_page": 27
+  },
+  {
+    "level": 2,
+    "title": "3.11 Differences between the proposal and the final implementation",
+    "pdf_page": 31,
+    "printed_page": 28
+  },
+  {
+    "level": 1,
+    "title": "Chapter 4. Experimental Results",
+    "pdf_page": 34,
+    "printed_page": 31
+  },
+  {
+    "level": 2,
+    "title": "4.1 Experimental run summary",
+    "pdf_page": 34,
+    "printed_page": 31
+  },
+  {
+    "level": 2,
+    "title": "4.2 Study A: policy behavior and constant-scale accuracy",
+    "pdf_page": 34,
+    "printed_page": 31
+  },
+  {
+    "level": 2,
+    "title": "4.3 Study A: majority voting versus PRM best-of-eight",
+    "pdf_page": 35,
+    "printed_page": 32
+  },
+  {
+    "level": 2,
+    "title": "4.4 Study A: released process-supervision data",
+    "pdf_page": 36,
+    "printed_page": 33
+  },
+  {
+    "level": 2,
+    "title": "4.5 Study B: dataset verification and splits",
+    "pdf_page": 37,
+    "printed_page": 34
+  },
+  {
+    "level": 2,
+    "title": "4.6 Study B: fine-tuned BERT results",
+    "pdf_page": 38,
+    "printed_page": 35
+  },
+  {
+    "level": 2,
+    "title": "4.7 Study B: comparator ladder",
+    "pdf_page": 39,
+    "printed_page": 36
+  },
+  {
+    "level": 2,
+    "title": "4.8 Study B: error analysis",
+    "pdf_page": 41,
+    "printed_page": 38
+  },
+  {
+    "level": 2,
+    "title": "4.9 Generalization and context overlap analysis",
+    "pdf_page": 42,
+    "printed_page": 39
+  },
+  {
+    "level": 2,
+    "title": "4.10 Cross-study result summary",
+    "pdf_page": 43,
+    "printed_page": 40
+  },
+  {
+    "level": 1,
+    "title": "Chapter 5. Analysis and Discussion",
+    "pdf_page": 44,
+    "printed_page": 41
+  },
+  {
+    "level": 2,
+    "title": "5.1 RQ1: does the released MedS³ policy behave as documented?",
+    "pdf_page": 44,
+    "printed_page": 41
+  },
+  {
+    "level": 2,
+    "title": "5.2 RQ2: does the process reward model add value?",
+    "pdf_page": 44,
+    "printed_page": 41
+  },
+  {
+    "level": 2,
+    "title": "5.3 RQ3: adaptation at approximately constant scale",
+    "pdf_page": 45,
+    "printed_page": 42
+  },
+  {
+    "level": 2,
+    "title": "5.4 RQ4: a fine-tuned 110M model against larger unadapted models",
+    "pdf_page": 46,
+    "printed_page": 43
+  },
+  {
+    "level": 3,
+    "title": "5.4.1 Adaptation and architecture remain partly confounded",
+    "pdf_page": 46,
+    "printed_page": 43
+  },
+  {
+    "level": 3,
+    "title": "5.4.2 Label-provenance asymmetry",
+    "pdf_page": 46,
+    "printed_page": 43
+  },
+  {
+    "level": 3,
+    "title": "5.4.3 The missing condition",
+    "pdf_page": 47,
+    "printed_page": 44
+  },
+  {
+    "level": 2,
+    "title": "5.5 RQ5: compute and resource efficiency",
+    "pdf_page": 47,
+    "printed_page": 44
+  },
+  {
+    "level": 2,
+    "title": "5.6 What the two studies jointly show",
+    "pdf_page": 47,
+    "printed_page": 44
+  },
+  {
+    "level": 2,
+    "title": "5.7 Original contribution",
+    "pdf_page": 48,
+    "printed_page": 45
+  },
+  {
+    "level": 2,
+    "title": "5.8 Limitations and threats to validity",
+    "pdf_page": 48,
+    "printed_page": 45
+  },
+  {
+    "level": 2,
+    "title": "5.9 Reproducibility evidence and unresolved provenance",
+    "pdf_page": 51,
+    "printed_page": 48
+  },
+  {
+    "level": 2,
+    "title": "5.10 Ethical and clinical discussion",
+    "pdf_page": 52,
+    "printed_page": 49
+  },
+  {
+    "level": 1,
+    "title": "Chapter 6. Conclusion and Future Work",
+    "pdf_page": 54,
+    "printed_page": 51
+  },
+  {
+    "level": 2,
+    "title": "6.1 Conclusion",
+    "pdf_page": 54,
+    "printed_page": 51
+  },
+  {
+    "level": 2,
+    "title": "6.2 Answers to the research questions",
+    "pdf_page": 54,
+    "printed_page": 51
+  },
+  {
+    "level": 2,
+    "title": "6.3 Achievement of aim and objectives",
+    "pdf_page": 55,
+    "printed_page": 52
+  },
+  {
+    "level": 2,
+    "title": "6.4 Main limitations",
+    "pdf_page": 55,
+    "printed_page": 52
+  },
+  {
+    "level": 2,
+    "title": "6.5 Future work",
+    "pdf_page": 55,
+    "printed_page": 52
+  },
+  {
+    "level": 3,
+    "title": "6.5.1 Adapt a larger model on the same Study B dataset",
+    "pdf_page": 56,
+    "printed_page": 53
+  },
+  {
+    "level": 3,
+    "title": "6.5.2 Repeat training across multiple seeds",
+    "pdf_page": 56,
+    "printed_page": 53
+  },
+  {
+    "level": 3,
+    "title": "6.5.3 Rebuild the split with context grouped partitioning",
+    "pdf_page": 56,
+    "printed_page": 53
+  },
+  {
+    "level": 3,
+    "title": "6.5.4 Clinician adjudicate a representative subset",
+    "pdf_page": 56,
+    "printed_page": 53
+  },
+  {
+    "level": 3,
+    "title": "6.5.5 Test multiple generative prompting and few-shot conditions",
+    "pdf_page": 56,
+    "printed_page": 53
+  },
+  {
+    "level": 3,
+    "title": "6.5.6 Expand the MedS³ evaluation beyond one 150-item sample",
+    "pdf_page": 56,
+    "printed_page": 53
+  },
+  {
+    "level": 3,
+    "title": "6.5.7 Investigate PRM behavior across candidate-set sizes and datasets",
+    "pdf_page": 57,
+    "printed_page": 54
+  },
+  {
+    "level": 3,
+    "title": "6.5.8 Measure compute and energy properly",
+    "pdf_page": 57,
+    "printed_page": 54
+  },
+  {
+    "level": 3,
+    "title": "6.5.9 Resolve the corpus and oracle-removal provenance",
+    "pdf_page": 57,
+    "printed_page": 54
+  },
+  {
+    "level": 1,
+    "title": "Chapter 7. BCS Project Criteria and Self Reflection",
+    "pdf_page": 58,
+    "printed_page": 55
+  },
+  {
+    "level": 2,
+    "title": "7.1 BCS criteria mapped to project evidence",
+    "pdf_page": 58,
+    "printed_page": 55
+  },
+  {
+    "level": 2,
+    "title": "7.2 Criterion 6: critical self-evaluation",
+    "pdf_page": 58,
+    "printed_page": 55
+  },
+  {
+    "level": 3,
+    "title": "7.2.1 What I did well",
+    "pdf_page": 58,
+    "printed_page": 55
+  },
+  {
+    "level": 3,
+    "title": "7.2.2 What I did poorly",
+    "pdf_page": 59,
+    "printed_page": 56
+  },
+  {
+    "level": 3,
+    "title": "7.2.3 Technical mistakes and incorrect assumptions",
+    "pdf_page": 59,
+    "printed_page": 56
+  },
+  {
+    "level": 3,
+    "title": "7.2.4 Skills developed",
+    "pdf_page": 60,
+    "printed_page": 57
+  },
+  {
+    "level": 3,
+    "title": "7.2.5 Project management, communication and time management",
+    "pdf_page": 60,
+    "printed_page": 57
+  },
+  {
+    "level": 3,
+    "title": "7.2.6 What I learned about experimental software development",
+    "pdf_page": 61,
+    "printed_page": 58
+  },
+  {
+    "level": 1,
+    "title": "Bibliography",
+    "pdf_page": 62,
+    "printed_page": 59
+  },
+  {
+    "level": 1,
+    "title": "Appendix A. Proposal-to-final scope traceability",
+    "pdf_page": 66,
+    "printed_page": 63
+  },
+  {
+    "level": 1,
+    "title": "Appendix B. Reproducibility record and supporting detail",
+    "pdf_page": 67,
+    "printed_page": 64
+  },
+  {
+    "level": 1,
+    "title": "Appendix C. Key evaluation algorithms",
+    "pdf_page": 69,
+    "printed_page": 66
+  },
+  {
+    "level": 2,
+    "title": "C.1 multiple-choice answer parsing",
+    "pdf_page": 69,
+    "printed_page": 66
+  },
+  {
+    "level": 2,
+    "title": "C.2 Majority vote and PRM selection",
+    "pdf_page": 69,
+    "printed_page": 66
+  },
+  {
+    "level": 2,
+    "title": "C.3 Extractive answer selection",
+    "pdf_page": 69,
+    "printed_page": 66
+  },
+  {
+    "level": 1,
+    "title": "Appendix D. Dataset provenance completion record",
+    "pdf_page": 70,
+    "printed_page": 67
+  },
+  {
+    "level": 1,
+    "title": "Appendix E. AI-assistance disclosure",
+    "pdf_page": 71,
+    "printed_page": 68
+  },
+  {
+    "level": 1,
+    "title": "Appendix F. Dissertation-to-notebook evidence map",
+    "pdf_page": 72,
+    "printed_page": 69
+  },
+  {
+    "level": 1,
+    "title": "Appendix G. Limitations matrix",
+    "pdf_page": 74,
+    "printed_page": 71
+  },
+  {
+    "level": 1,
+    "title": "Appendix H. Provenance, licence and reproducibility record",
+    "pdf_page": 76,
+    "printed_page": 73
+  },
+  {
+    "level": 2,
+    "title": "H.1 Corpus sources",
+    "pdf_page": 76,
+    "printed_page": 73
+  },
+  {
+    "level": 2,
+    "title": "H.2 Third-party models and data",
+    "pdf_page": 77,
+    "printed_page": 74
+  },
+  {
+    "level": 2,
+    "title": "H.3 Reproducibility snapshot",
+    "pdf_page": 77,
+    "printed_page": 74
+  },
+  {
+    "level": 2,
+    "title": "H.4 Redistribution status by artefact type",
+    "pdf_page": 78,
+    "printed_page": 75
+  }
+]

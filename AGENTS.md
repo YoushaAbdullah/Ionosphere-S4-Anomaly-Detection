@@ -22,6 +22,22 @@ The project context guide contains the approved methodology, known limitations, 
 source-of-truth files, and project state. Do not rely on access to an earlier chat.
 If an applicable instruction file is missing, report it before changing the project.
 
+## Dissertation writing
+
+For dissertation planning, drafting, revision or structural review, read
+[`Q4 Paper Code/Dissertation_Writing/Dissertation.md`](Q4%20Paper%20Code/Dissertation_Writing/Dissertation.md)
+completely, followed by its linked
+[`SOURCE_HEADING_REGISTER.md`](Q4%20Paper%20Code/Dissertation_Writing/SOURCE_HEADING_REGISTER.md).
+These derive the supplied `FINAL.pdf` example's seven-chapter structure, paragraph
+and sentence functions, visual storytelling, 31 table roles, 16 figure roles and
+eight appendices. Use original wording and the owner's verified S4 evidence;
+source-specific Liverpool/BCS declarations are not this project's requirements.
+Consult `source_audit.json` for measured source properties. Read the relevant
+experiment and comparative-manuscript contexts below before making research
+claims. Dissertation rules supplement scientific rules; they do not authorize
+methodology changes or replace the journal article's format. Keep the original
+PDF and verbatim extracts local and ignored. Do not create a nested agent file.
+
 ## Repository layout and workspace hygiene
 
 For the separate **supervised imbalance-learning experiment**, read
