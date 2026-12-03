@@ -1,0 +1,6 @@
+stage,representation,features,retained_variance,output_dimensions,pseudo_classes,s4_forced_when_not_used_by_tree,seconds
+final,PCA,Corrected_S4 + PCA(other predictors),0.8046691552731767,5,,,
+final,GA_K10,"[""L2 CNo"", ""Azimuth_sin"", ""Azimuth_cos"", ""Elevation"", ""Average of Carrier divergence"", ""Corrected_S4"", ""TEC at TOW"", ""Sigma of Carrier Divergence""]",,8,10.0,,3.514901845002896
+final,C45_K10,"[""L1 CNo"", ""L2 CNo"", ""Azimuth_sin"", ""Azimuth_cos"", ""Elevation"", ""Average of Carrier divergence"", ""Corrected_S4"", ""TEC at TOW"", ""Sigma of Carrier Divergence""]",,9,10.0,False,1.3807450430031167
+final,GA_K100,"[""L1 CNo"", ""L2 CNo"", ""Azimuth_sin"", ""Azimuth_cos"", ""Elevation"", ""Average of Carrier divergence"", ""Corrected_S4"", ""TEC at TOW"", ""Sigma of Carrier Divergence""]",,9,100.0,,52.653819533996284
+final,C45_K100,"[""L1 CNo"", ""L2 CNo"", ""Azimuth_sin"", ""Azimuth_cos"", ""Elevation"", ""Average of Carrier divergence"", ""Corrected_S4"", ""TEC at TOW"", ""Sigma of Carrier Divergence""]",,9,100.0,False,1.3207462650025263

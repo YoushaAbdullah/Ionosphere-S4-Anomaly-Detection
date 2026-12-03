@@ -1,0 +1,42 @@
+{
+  "python": "3.12.14",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "java": "openjdk version \"21.0.13\" 2026-10-20\nOpenJDK Runtime Environment (build 21.0.13+9-1-deb13u2-Debian)\nOpenJDK 64-Bit Server VM (build 21.0.13+9-1-deb13u2-Debian, mixed mode, sharing)",
+  "base_revision": "151acafe4bda566d175d831a2e7eac6de723ede8",
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8",
+    "imbalanced-learn": "0.14.2",
+    "xgboost-cpu": "3.4.1",
+    "deap": "1.4.3",
+    "python-docx": "1.2.0"
+  },
+  "source_checksums": {
+    "pipeline.py": "fabd6c3b45ae0e60cafdc9257d783a205353df9d85d4d5699b804e4511bb5d88",
+    "data.py": "f64e3217fb3626e30cea8d2926dbcac3c4a151a323c19cf2645a20b96c3e59af",
+    "features.py": "9d6d2d05d6113d6d260bd6a4ab13c83ac38a711171013b0406acbbde863fa24d",
+    "splits.py": "9af8ca2ec4e18f1602b9e7a77faa5e267aa6c7abdc1b9298e0f597dd02ed93df",
+    "occ_adapter.py": "276989b1d1179caf9d59fa9f84baa4429d8e44dc308363c3fee2f0df4b9e8287",
+    "training.py": "db5e346d9e0d12f2892c1a2bc54e461c146476fbbf9fd433d281edab21b14b2d",
+    "evaluation.py": "41ee7a0a44a0b0cefd29225d60389abb879a99520c9c72d81382c249b5aa77dc",
+    "reporting.py": "c4d0256044341a7cc34b3dc15bac6a2f22f3cb254b457a4176965cefe751d8bd",
+    "verify_exclusion.py": "c3ab8646c3913690d9134a6ad466d0201327a0211fc73a3ccdd9bbccab1bb1ad",
+    "revise_submission.py": "920ee24d569c2bb4b0ab803cb377b58d5678d29c649901ff39b2bf7d578caa72",
+    "package_submission.py": "dcc389dac47e42ca4f2c8a6580adc74f36c2752ee95edb32e58815cdbf15c21d",
+    "external_validation.py": "2cad27e328cdf9277e5161b7d974d18f23ebcb1a41a99f6b2a1e019e7211577f",
+    "verify_external.py": "88329e3d5b40896aa4e1e92a525aacac9b64efca35f8bfd6b48c7a432bfd319e",
+    "external_validation_plan.json": "53acc8a7c3db2f5e9fa6468287cadcf0b3ff89f8a07001fd5a888342f7cba51d",
+    "requirements.txt": "19ac6858d1d63d5509e476df8624ceffe0d9939e90fbb4e0eb1b3aeb81e948f8",
+    "requirements.in": "223677f89cb3874ae4491d1fe26577791a4b69dfcbebaaac9e8a2ebb6111f125",
+    "requirements-writing.txt": "d3a03c336dddbaa4195a849cd8598a2662c200d94ac4c8e7c632eba6b85f5634",
+    "requirements-writing.in": "34cd06603235845a797725fde1d8ce6df6840a8dc65b1c60a1d54719b20bca6d",
+    "README.md": "10a8927aedf7cca05aab5298a570980d6e247789dc137facc9df32b874413bc3",
+    "S4_EXCLUSION_README.md": "7f83e616af6c58440410b6849fb45993918945fbd097fa7394587e69fd9acab1",
+    "JOURNAL_SUBMISSION_CHECK.md": "aa6789dc2ebfee413d6b3d167a298ab33d2b299bfc80f8a30100217c9e2917db",
+    "PROJECT_CONTEXT.md": "4ced67c6af42827da808daba0db7782d998abe36ef2ef4763efdc4ee9990165f",
+    "S4_Reference_Audit_Manuscript.docx": "955f12682fd47ad95465f4c17b7fbd272937d4cf9f2d323ed4141b20522c5c9e"
+  }
+}

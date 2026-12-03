@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "metric_rows": 1098,
+  "without_s4_and_replayed_rows_verified": 826,
+  "with_s4_historical_rows_from_github_archive": 272,
+  "with_s4_external_replay_rows": 272,
+  "error_breakdown_rows": 6302,
+  "frozen_settings_sha256": "29b0fda29a2de625fae0c87b5e44640e560ac0c5451ca36e7299a3a1625f7769"
+}

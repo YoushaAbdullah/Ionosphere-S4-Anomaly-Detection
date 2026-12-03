@@ -1,0 +1,10 @@
+{
+  "L1 CNo": "receiver L1 carrier-to-noise density",
+  "L2 CNo": "receiver L2 carrier-to-noise density",
+  "Azimuth_sin": "sine of satellite azimuth",
+  "Azimuth_cos": "cosine of satellite azimuth",
+  "Elevation": "satellite elevation",
+  "Average of Carrier divergence": "receiver carrier divergence mean",
+  "TEC at TOW": "total electron content",
+  "Sigma of Carrier Divergence": "receiver carrier divergence deviation"
+}

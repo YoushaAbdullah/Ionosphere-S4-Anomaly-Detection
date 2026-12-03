@@ -1,0 +1,15 @@
+{
+  "dataverse_doi": "10.18710/RSBWOH",
+  "version": "1.0",
+  "file_id": 213435,
+  "public_zip_sha256": "4f94f7dc1c130e78813324dec3433649ca432820130c68e46bc122f63c6e6d01",
+  "public_zip_bytes": 109192900,
+  "executed_zip_sha256": "e7b2e4882ac7c856d438b4e2210993c1a643af52abb6f59ca19c79afe175504e",
+  "executed_zip_bytes": 122198332,
+  "executed_csv_files": 221,
+  "public_csv_files": 221,
+  "payload_identical": true,
+  "only_executed": [],
+  "only_public": [],
+  "changed_shared": []
+}

@@ -1,0 +1,912 @@
+{
+  "status": "OK",
+  "data": {
+    "id": 213427,
+    "identifier": "RSBWOH",
+    "persistentUrl": "https://doi.org/10.18710/RSBWOH",
+    "protocol": "doi",
+    "authority": "10.18710",
+    "separator": "/",
+    "publisher": "DataverseNO",
+    "publicationDate": "2024-09-06",
+    "storageIdentifier": "S3://10.18710/RSBWOH",
+    "datasetType": "dataset",
+    "locks": [],
+    "latestVersion": {
+      "id": 4350,
+      "datasetId": 213427,
+      "datasetPersistentId": "doi:10.18710/RSBWOH",
+      "datasetType": "dataset",
+      "storageIdentifier": "S3://10.18710/RSBWOH",
+      "versionNumber": 1,
+      "internalVersionNumber": 31,
+      "versionMinorNumber": 0,
+      "versionState": "RELEASED",
+      "latestVersionPublishingState": "RELEASED",
+      "deaccessionLink": "",
+      "distributionDate": "2024-08-21",
+      "lastUpdateTime": "2024-09-06T07:44:16Z",
+      "releaseTime": "2024-09-06T07:44:16Z",
+      "createTime": "2024-08-21T14:29:07Z",
+      "publicationDate": "2024-09-06",
+      "citationDate": "2024-09-06",
+      "license": {
+        "name": "CC0 1.0",
+        "uri": "http://creativecommons.org/publicdomain/zero/1.0",
+        "iconUri": "https://licensebuttons.net/p/zero/1.0/88x31.png",
+        "rightsIdentifier": "CC0-1.0",
+        "rightsIdentifierScheme": "SPDX",
+        "schemeUri": "https://spdx.org/licenses/",
+        "languageCode": "en"
+      },
+      "fileAccessRequest": true,
+      "metadataBlocks": {
+        "citation": {
+          "displayName": "Citation Metadata",
+          "name": "citation",
+          "fields": [
+            {
+              "typeName": "title",
+              "multiple": false,
+              "typeClass": "primitive",
+              "value": "GNSS scintillation and TEC data at Skibotn in 2014-2023"
+            },
+            {
+              "typeName": "alternativeURL",
+              "multiple": false,
+              "typeClass": "primitive",
+              "value": "http://tid.uio.no/plasma/gps_overview/GPS/show_plot.html"
+            },
+            {
+              "typeName": "author",
+              "multiple": true,
+              "typeClass": "compound",
+              "value": [
+                {
+                  "authorName": {
+                    "typeName": "authorName",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "Jin, Yaqi"
+                  },
+                  "authorAffiliation": {
+                    "typeName": "authorAffiliation",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "University of Oslo"
+                  },
+                  "authorIdentifierScheme": {
+                    "typeName": "authorIdentifierScheme",
+                    "multiple": false,
+                    "typeClass": "controlledVocabulary",
+                    "value": "ORCID"
+                  },
+                  "authorIdentifier": {
+                    "typeName": "authorIdentifier",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "0000-0002-0076-9579"
+                  }
+                }
+              ]
+            },
+            {
+              "typeName": "datasetContact",
+              "multiple": true,
+              "typeClass": "compound",
+              "value": [
+                {
+                  "datasetContactName": {
+                    "typeName": "datasetContactName",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "Jin, Yaqi"
+                  },
+                  "datasetContactAffiliation": {
+                    "typeName": "datasetContactAffiliation",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "University of Oslo"
+                  },
+                  "datasetContactEmail": {
+                    "typeName": "datasetContactEmail",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "yaqi.jin@fys.uio.no"
+                  }
+                }
+              ]
+            },
+            {
+              "typeName": "dsDescription",
+              "multiple": true,
+              "typeClass": "compound",
+              "value": [
+                {
+                  "dsDescriptionValue": {
+                    "typeName": "dsDescriptionValue",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "This is a collection of GNSS scintillation and TEC data at Skibotn (SKN) in 2014-2023. The GPS scintillation receiver is the standard GPS Ionospheric Scintillation/total electron content (TEC) Monitor (GISTM), model GSV4004. It was originally installed at Blindern campus and then moved to Skibotn in September, 2014. The dataset contains the standard minutely phase and amplitude scintillation indices as well as TEC. The TEC data are calibrated using the GPS-SCINDA software (Carrano et al., Radio Science, 2009). One example of the quick-look plot is shown in skn_quick-look_example.png. For the quick-look plots of other days, please go to http://tid.uio.no/plasma/gps_overview/GPS/show_plot.html. Each zip file contains daily observation files in csv format for the whole year. Note that this receiver was not continuously operated, with observation break during summer. The monthly data availability is shown in the figure skn_avail.png. Some usage suggestions can be found in the file \t00_README.txt."
+                  },
+                  "dsDescriptionDate": {
+                    "typeName": "dsDescriptionDate",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "2024-09-02"
+                  }
+                }
+              ]
+            },
+            {
+              "typeName": "subject",
+              "multiple": true,
+              "typeClass": "controlledVocabulary",
+              "value": [
+                "Earth and Environmental Sciences",
+                "Physics"
+              ]
+            },
+            {
+              "typeName": "keyword",
+              "multiple": true,
+              "typeClass": "compound",
+              "value": [
+                {
+                  "keywordValue": {
+                    "typeName": "keywordValue",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "Global Navigation Satellite System (GNSS) scintillation"
+                  }
+                },
+                {
+                  "keywordValue": {
+                    "typeName": "keywordValue",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "Total Electron content (TEC)"
+                  }
+                },
+                {
+                  "keywordValue": {
+                    "typeName": "keywordValue",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "Skibotn"
+                  }
+                },
+                {
+                  "keywordValue": {
+                    "typeName": "keywordValue",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "space weather"
+                  }
+                },
+                {
+                  "keywordValue": {
+                    "typeName": "keywordValue",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "ionosphere"
+                  }
+                },
+                {
+                  "keywordValue": {
+                    "typeName": "keywordValue",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "aurora"
+                  }
+                }
+              ]
+            },
+            {
+              "typeName": "publication",
+              "multiple": true,
+              "typeClass": "compound",
+              "value": [
+                {
+                  "publicationCitation": {
+                    "typeName": "publicationCitation",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "Jin, Y., & Oksavik, K. (2018). GPS scintillations and losses of signal lock at high latitudes during the 2015 St. Patrick\u2019s Day storm. Journal of Geophysical Research: Space Physics, 123."
+                  },
+                  "publicationURL": {
+                    "typeName": "publicationURL",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "https://doi.org/10.1029/2018JA025933"
+                  }
+                },
+                {
+                  "publicationCitation": {
+                    "typeName": "publicationCitation",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "Belakhovsky, V. B., Jin, Y., and Miloch, W. J. (2021). Influence of different types of ionospheric disturbances on GPS signals at polar latitudes, Ann. Geophys., 39, 687\u2013700."
+                  },
+                  "publicationURL": {
+                    "typeName": "publicationURL",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "https://doi.org/10.5194/angeo-39-687-2021"
+                  }
+                }
+              ]
+            },
+            {
+              "typeName": "language",
+              "multiple": true,
+              "typeClass": "controlledVocabulary",
+              "value": [
+                "English"
+              ]
+            },
+            {
+              "typeName": "producer",
+              "multiple": true,
+              "typeClass": "compound",
+              "value": [
+                {
+                  "producerName": {
+                    "typeName": "producerName",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "University of Oslo"
+                  },
+                  "producerAffiliation": {
+                    "typeName": "producerAffiliation",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "Department of Physics"
+                  },
+                  "producerAbbreviation": {
+                    "typeName": "producerAbbreviation",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "UiO"
+                  },
+                  "producerURL": {
+                    "typeName": "producerURL",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "https://www.uio.no/english/"
+                  }
+                }
+              ]
+            },
+            {
+              "typeName": "productionPlace",
+              "multiple": true,
+              "typeClass": "primitive",
+              "value": [
+                "Skibotn"
+              ]
+            },
+            {
+              "typeName": "contributor",
+              "multiple": true,
+              "typeClass": "compound",
+              "value": [
+                {
+                  "contributorType": {
+                    "typeName": "contributorType",
+                    "multiple": false,
+                    "typeClass": "controlledVocabulary",
+                    "value": "Data Collector"
+                  },
+                  "contributorName": {
+                    "typeName": "contributorName",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "Lybekk, Bj\u00f8rn"
+                  }
+                },
+                {
+                  "contributorType": {
+                    "typeName": "contributorType",
+                    "multiple": false,
+                    "typeClass": "controlledVocabulary",
+                    "value": "Project Leader"
+                  },
+                  "contributorName": {
+                    "typeName": "contributorName",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "Moen, J\u00f8ran"
+                  }
+                },
+                {
+                  "contributorType": {
+                    "typeName": "contributorType",
+                    "multiple": false,
+                    "typeClass": "controlledVocabulary",
+                    "value": "Hosting Institution"
+                  },
+                  "contributorName": {
+                    "typeName": "contributorName",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "Troms\u00f8 Geophysical Observatory"
+                  }
+                }
+              ]
+            },
+            {
+              "typeName": "distributor",
+              "multiple": true,
+              "typeClass": "compound",
+              "value": [
+                {
+                  "distributorName": {
+                    "typeName": "distributorName",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "University of Oslo"
+                  },
+                  "distributorAbbreviation": {
+                    "typeName": "distributorAbbreviation",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "UiO"
+                  },
+                  "distributorURL": {
+                    "typeName": "distributorURL",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "https://dataverse.no/dataverse/uio"
+                  }
+                }
+              ]
+            },
+            {
+              "typeName": "distributionDate",
+              "multiple": false,
+              "typeClass": "primitive",
+              "value": "2024-08-21"
+            },
+            {
+              "typeName": "depositor",
+              "multiple": false,
+              "typeClass": "primitive",
+              "value": "Jin, Yaqi"
+            },
+            {
+              "typeName": "dateOfDeposit",
+              "multiple": false,
+              "typeClass": "primitive",
+              "value": "2024-08-21"
+            },
+            {
+              "typeName": "timePeriodCovered",
+              "multiple": true,
+              "typeClass": "compound",
+              "value": [
+                {
+                  "timePeriodCoveredStart": {
+                    "typeName": "timePeriodCoveredStart",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "2014-09-30"
+                  },
+                  "timePeriodCoveredEnd": {
+                    "typeName": "timePeriodCoveredEnd",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "2023-12-31"
+                  }
+                }
+              ]
+            },
+            {
+              "typeName": "dateOfCollection",
+              "multiple": true,
+              "typeClass": "compound",
+              "value": [
+                {
+                  "dateOfCollectionStart": {
+                    "typeName": "dateOfCollectionStart",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "2014-09-30"
+                  },
+                  "dateOfCollectionEnd": {
+                    "typeName": "dateOfCollectionEnd",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "2023-12-31"
+                  }
+                }
+              ]
+            },
+            {
+              "typeName": "kindOfData",
+              "multiple": true,
+              "typeClass": "primitive",
+              "value": [
+                "GPS scintillation data"
+              ]
+            }
+          ]
+        },
+        "geospatial": {
+          "displayName": "Geospatial Metadata",
+          "name": "geospatial",
+          "fields": [
+            {
+              "typeName": "geographicCoverage",
+              "multiple": true,
+              "typeClass": "compound",
+              "value": [
+                {
+                  "country": {
+                    "typeName": "country",
+                    "multiple": false,
+                    "typeClass": "controlledVocabulary",
+                    "value": "Norway"
+                  },
+                  "state": {
+                    "typeName": "state",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "Troms"
+                  },
+                  "city": {
+                    "typeName": "city",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "Skibotn"
+                  },
+                  "otherGeographicCoverage": {
+                    "typeName": "otherGeographicCoverage",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "TGO Skibotn Observatory"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "astrophysics": {
+          "displayName": "Astronomy and Astrophysics Metadata",
+          "name": "astrophysics",
+          "fields": [
+            {
+              "typeName": "astroType",
+              "multiple": true,
+              "typeClass": "controlledVocabulary",
+              "value": [
+                "Table",
+                "Observation"
+              ]
+            },
+            {
+              "typeName": "astroFacility",
+              "multiple": true,
+              "typeClass": "primitive",
+              "value": [
+                "TGO Skibotn Observatory"
+              ]
+            },
+            {
+              "typeName": "astroInstrument",
+              "multiple": true,
+              "typeClass": "primitive",
+              "value": [
+                "GPS scintillation receiver GSV 4004"
+              ]
+            },
+            {
+              "typeName": "resolution.Temporal",
+              "multiple": false,
+              "typeClass": "primitive",
+              "value": "60 seconds"
+            },
+            {
+              "typeName": "coverage.Temporal",
+              "multiple": true,
+              "typeClass": "compound",
+              "value": [
+                {
+                  "coverage.Temporal.StartTime": {
+                    "typeName": "coverage.Temporal.StartTime",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "2014-09-30"
+                  },
+                  "coverage.Temporal.StopTime": {
+                    "typeName": "coverage.Temporal.StopTime",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "2023-12-31"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "files": [
+        {
+          "description": "readme file",
+          "label": "00_README.txt",
+          "restricted": false,
+          "version": 1,
+          "datasetVersionId": 4350,
+          "dataFile": {
+            "id": 214293,
+            "persistentId": "doi:10.18710/RSBWOH/WBH2MK",
+            "pidURL": "https://doi.org/10.18710/RSBWOH/WBH2MK",
+            "filename": "00_README.txt",
+            "contentType": "text/plain",
+            "friendlyType": "Plain Text",
+            "filesize": 6536,
+            "description": "readme file",
+            "storageIdentifier": "S3://uit-dataverseno-prod01:191c1eece2b-5ce17442ff19",
+            "rootDataFileId": -1,
+            "md5": "6ed65526ee3a66880837beba4c20608c",
+            "checksum": {
+              "type": "MD5",
+              "value": "6ed65526ee3a66880837beba4c20608c"
+            },
+            "tabularData": false,
+            "creationDate": "2024-09-05",
+            "publicationDate": "2024-09-06",
+            "lastUpdateTime": "2024-09-06T07:44:16Z",
+            "fileAccessRequest": true
+          }
+        },
+        {
+          "description": "GNSS scintillation and TEC data in 2014",
+          "label": "2014.zip",
+          "restricted": false,
+          "version": 1,
+          "datasetVersionId": 4350,
+          "dataFile": {
+            "id": 213429,
+            "persistentId": "doi:10.18710/RSBWOH/N4RWFZ",
+            "pidURL": "https://doi.org/10.18710/RSBWOH/N4RWFZ",
+            "filename": "2014.zip",
+            "contentType": "application/zip",
+            "friendlyType": "ZIP Archive",
+            "filesize": 28501338,
+            "description": "GNSS scintillation and TEC data in 2014",
+            "storageIdentifier": "S3://uit-dataverseno-prod01:191756035a8-f0de2a7478b6",
+            "rootDataFileId": -1,
+            "md5": "36be70208a99d3144735fafb0ddebff0",
+            "checksum": {
+              "type": "MD5",
+              "value": "36be70208a99d3144735fafb0ddebff0"
+            },
+            "tabularData": false,
+            "creationDate": "2024-08-21",
+            "publicationDate": "2024-09-06",
+            "lastUpdateTime": "2024-09-06T07:44:16Z",
+            "fileAccessRequest": true
+          }
+        },
+        {
+          "label": "2015.zip",
+          "restricted": false,
+          "version": 1,
+          "datasetVersionId": 4350,
+          "dataFile": {
+            "id": 213430,
+            "persistentId": "doi:10.18710/RSBWOH/NBUZIA",
+            "pidURL": "https://doi.org/10.18710/RSBWOH/NBUZIA",
+            "filename": "2015.zip",
+            "contentType": "application/zip",
+            "friendlyType": "ZIP Archive",
+            "filesize": 55773624,
+            "storageIdentifier": "S3://uit-dataverseno-prod01:19175678252-f7a51312ef0a",
+            "rootDataFileId": -1,
+            "md5": "2dc04ea4117e5dedfafbeb30cce2e9b3",
+            "checksum": {
+              "type": "MD5",
+              "value": "2dc04ea4117e5dedfafbeb30cce2e9b3"
+            },
+            "tabularData": false,
+            "creationDate": "2024-08-21",
+            "publicationDate": "2024-09-06",
+            "lastUpdateTime": "2024-09-06T07:44:16Z",
+            "fileAccessRequest": true
+          }
+        },
+        {
+          "description": "GNSS scintillation and TEC data in 2016",
+          "label": "2016.zip",
+          "restricted": false,
+          "version": 1,
+          "datasetVersionId": 4350,
+          "dataFile": {
+            "id": 213438,
+            "persistentId": "doi:10.18710/RSBWOH/VRCEOX",
+            "pidURL": "https://doi.org/10.18710/RSBWOH/VRCEOX",
+            "filename": "2016.zip",
+            "contentType": "application/zip",
+            "friendlyType": "ZIP Archive",
+            "filesize": 18509969,
+            "description": "GNSS scintillation and TEC data in 2016",
+            "storageIdentifier": "S3://uit-dataverseno-prod01:191756806c3-41e4f55e0e60",
+            "rootDataFileId": -1,
+            "md5": "d38d440c9d820eeb4a204ff3fb4be6a6",
+            "checksum": {
+              "type": "MD5",
+              "value": "d38d440c9d820eeb4a204ff3fb4be6a6"
+            },
+            "tabularData": false,
+            "creationDate": "2024-08-21",
+            "publicationDate": "2024-09-06",
+            "lastUpdateTime": "2024-09-06T07:44:16Z",
+            "fileAccessRequest": true
+          }
+        },
+        {
+          "description": "GNSS scintillation and TEC data in 2017",
+          "label": "2017.zip",
+          "restricted": false,
+          "version": 1,
+          "datasetVersionId": 4350,
+          "dataFile": {
+            "id": 213437,
+            "persistentId": "doi:10.18710/RSBWOH/4INIE3",
+            "pidURL": "https://doi.org/10.18710/RSBWOH/4INIE3",
+            "filename": "2017.zip",
+            "contentType": "application/zip",
+            "friendlyType": "ZIP Archive",
+            "filesize": 31577336,
+            "description": "GNSS scintillation and TEC data in 2017",
+            "storageIdentifier": "S3://uit-dataverseno-prod01:19175684828-0d5d2689724e",
+            "rootDataFileId": -1,
+            "md5": "83e53e4bc5b17e28e9f09a19a32e5553",
+            "checksum": {
+              "type": "MD5",
+              "value": "83e53e4bc5b17e28e9f09a19a32e5553"
+            },
+            "tabularData": false,
+            "creationDate": "2024-08-21",
+            "publicationDate": "2024-09-06",
+            "lastUpdateTime": "2024-09-06T07:44:16Z",
+            "fileAccessRequest": true
+          }
+        },
+        {
+          "description": "GNSS scintillation and TEC data in 2018",
+          "label": "2018.zip",
+          "restricted": false,
+          "version": 1,
+          "datasetVersionId": 4350,
+          "dataFile": {
+            "id": 213432,
+            "persistentId": "doi:10.18710/RSBWOH/FGH9MF",
+            "pidURL": "https://doi.org/10.18710/RSBWOH/FGH9MF",
+            "filename": "2018.zip",
+            "contentType": "application/zip",
+            "friendlyType": "ZIP Archive",
+            "filesize": 110856609,
+            "description": "GNSS scintillation and TEC data in 2018",
+            "storageIdentifier": "S3://uit-dataverseno-prod01:191756a9900-c591ee9fa000",
+            "rootDataFileId": -1,
+            "md5": "ce692a160f58713b9c3ef508ae6cc76c",
+            "checksum": {
+              "type": "MD5",
+              "value": "ce692a160f58713b9c3ef508ae6cc76c"
+            },
+            "tabularData": false,
+            "creationDate": "2024-08-21",
+            "publicationDate": "2024-09-06",
+            "lastUpdateTime": "2024-09-06T07:44:16Z",
+            "fileAccessRequest": true
+          }
+        },
+        {
+          "description": "GNSS scintillation and TEC data in 2019",
+          "label": "2019.zip",
+          "restricted": false,
+          "version": 1,
+          "datasetVersionId": 4350,
+          "dataFile": {
+            "id": 213435,
+            "persistentId": "doi:10.18710/RSBWOH/GS4WYY",
+            "pidURL": "https://doi.org/10.18710/RSBWOH/GS4WYY",
+            "filename": "2019.zip",
+            "contentType": "application/zip",
+            "friendlyType": "ZIP Archive",
+            "filesize": 109192900,
+            "description": "GNSS scintillation and TEC data in 2019",
+            "storageIdentifier": "S3://uit-dataverseno-prod01:19175687c7d-bb5d3f6ef5ff",
+            "rootDataFileId": -1,
+            "md5": "507ec13320c031aedaca3bbc7d98dc2d",
+            "checksum": {
+              "type": "MD5",
+              "value": "507ec13320c031aedaca3bbc7d98dc2d"
+            },
+            "tabularData": false,
+            "creationDate": "2024-08-21",
+            "publicationDate": "2024-09-06",
+            "lastUpdateTime": "2024-09-06T07:44:16Z",
+            "fileAccessRequest": true
+          }
+        },
+        {
+          "description": "GNSS scintillation and TEC data in 2020",
+          "label": "2020.zip",
+          "restricted": false,
+          "version": 1,
+          "datasetVersionId": 4350,
+          "dataFile": {
+            "id": 213431,
+            "persistentId": "doi:10.18710/RSBWOH/HCYGNF",
+            "pidURL": "https://doi.org/10.18710/RSBWOH/HCYGNF",
+            "filename": "2020.zip",
+            "contentType": "application/zip",
+            "friendlyType": "ZIP Archive",
+            "filesize": 130051859,
+            "description": "GNSS scintillation and TEC data in 2020",
+            "storageIdentifier": "S3://uit-dataverseno-prod01:19175691740-693ae78f3b22",
+            "rootDataFileId": -1,
+            "md5": "790f36966277b3b820844cbc806c44f7",
+            "checksum": {
+              "type": "MD5",
+              "value": "790f36966277b3b820844cbc806c44f7"
+            },
+            "tabularData": false,
+            "creationDate": "2024-08-21",
+            "publicationDate": "2024-09-06",
+            "lastUpdateTime": "2024-09-06T07:44:16Z",
+            "fileAccessRequest": true
+          }
+        },
+        {
+          "description": "GNSS scintillation and TEC data in 2021",
+          "label": "2021.zip",
+          "restricted": false,
+          "version": 1,
+          "datasetVersionId": 4350,
+          "dataFile": {
+            "id": 213433,
+            "persistentId": "doi:10.18710/RSBWOH/HYL2HX",
+            "pidURL": "https://doi.org/10.18710/RSBWOH/HYL2HX",
+            "filename": "2021.zip",
+            "contentType": "application/zip",
+            "friendlyType": "ZIP Archive",
+            "filesize": 106068324,
+            "description": "GNSS scintillation and TEC data in 2021",
+            "storageIdentifier": "S3://uit-dataverseno-prod01:1917569923a-897774fb1e68",
+            "rootDataFileId": -1,
+            "md5": "2a51fdf9407bad41dd474291d8e88a25",
+            "checksum": {
+              "type": "MD5",
+              "value": "2a51fdf9407bad41dd474291d8e88a25"
+            },
+            "tabularData": false,
+            "creationDate": "2024-08-21",
+            "publicationDate": "2024-09-06",
+            "lastUpdateTime": "2024-09-06T07:44:16Z",
+            "fileAccessRequest": true
+          }
+        },
+        {
+          "description": "GNSS scintillation and TEC data in 2022",
+          "label": "2022.zip",
+          "restricted": false,
+          "version": 1,
+          "datasetVersionId": 4350,
+          "dataFile": {
+            "id": 213436,
+            "persistentId": "doi:10.18710/RSBWOH/ZAOTMP",
+            "pidURL": "https://doi.org/10.18710/RSBWOH/ZAOTMP",
+            "filename": "2022.zip",
+            "contentType": "application/zip",
+            "friendlyType": "ZIP Archive",
+            "filesize": 91309000,
+            "description": "GNSS scintillation and TEC data in 2022",
+            "storageIdentifier": "S3://uit-dataverseno-prod01:1917569e5a9-933c1419822e",
+            "rootDataFileId": -1,
+            "md5": "fa577bef2b503a1fa8a8d78ab42c8668",
+            "checksum": {
+              "type": "MD5",
+              "value": "fa577bef2b503a1fa8a8d78ab42c8668"
+            },
+            "tabularData": false,
+            "creationDate": "2024-08-21",
+            "publicationDate": "2024-09-06",
+            "lastUpdateTime": "2024-09-06T07:44:16Z",
+            "fileAccessRequest": true
+          }
+        },
+        {
+          "description": "GNSS scintillation and TEC data in 2023",
+          "label": "2023.zip",
+          "restricted": false,
+          "version": 1,
+          "datasetVersionId": 4350,
+          "dataFile": {
+            "id": 213434,
+            "persistentId": "doi:10.18710/RSBWOH/W3DOS5",
+            "pidURL": "https://doi.org/10.18710/RSBWOH/W3DOS5",
+            "filename": "2023.zip",
+            "contentType": "application/zip",
+            "friendlyType": "ZIP Archive",
+            "filesize": 117747907,
+            "description": "GNSS scintillation and TEC data in 2023",
+            "storageIdentifier": "S3://uit-dataverseno-prod01:191756a3a67-ca0a28cf5880",
+            "rootDataFileId": -1,
+            "md5": "f55799fcd0f4437185c2735a5c6fc283",
+            "checksum": {
+              "type": "MD5",
+              "value": "f55799fcd0f4437185c2735a5c6fc283"
+            },
+            "tabularData": false,
+            "creationDate": "2024-08-21",
+            "publicationDate": "2024-09-06",
+            "lastUpdateTime": "2024-09-06T07:44:16Z",
+            "fileAccessRequest": true
+          }
+        },
+        {
+          "description": "The monthly data availability for the Skibotn receiver during 2014-2023.",
+          "label": "skn_avail.png",
+          "restricted": false,
+          "version": 1,
+          "datasetVersionId": 4350,
+          "dataFile": {
+            "id": 213439,
+            "persistentId": "doi:10.18710/RSBWOH/AUQOSZ",
+            "pidURL": "https://doi.org/10.18710/RSBWOH/AUQOSZ",
+            "filename": "skn_avail.png",
+            "contentType": "image/png",
+            "friendlyType": "PNG Image",
+            "filesize": 47004,
+            "description": "The monthly data availability for the Skibotn receiver during 2014-2023.",
+            "storageIdentifier": "S3://uit-dataverseno-prod01:191756f147a-dbe529a4c89c",
+            "rootDataFileId": -1,
+            "md5": "e7503dfb0faffe64f97c048e22e4158b",
+            "checksum": {
+              "type": "MD5",
+              "value": "e7503dfb0faffe64f97c048e22e4158b"
+            },
+            "tabularData": false,
+            "creationDate": "2024-08-21",
+            "publicationDate": "2024-09-06",
+            "lastUpdateTime": "2024-09-06T07:44:16Z",
+            "fileAccessRequest": true
+          }
+        },
+        {
+          "description": "An example of the quick-look plot on March 17, 2015. From top to bottom are slant TEC, rate of change of TEC, amplitude and phase scintillaiton indices.",
+          "label": "skn_quick-look_example.png",
+          "restricted": false,
+          "version": 1,
+          "datasetVersionId": 4350,
+          "dataFile": {
+            "id": 213440,
+            "persistentId": "doi:10.18710/RSBWOH/UYLTGQ",
+            "pidURL": "https://doi.org/10.18710/RSBWOH/UYLTGQ",
+            "filename": "skn_quick-look_example.png",
+            "contentType": "image/png",
+            "friendlyType": "PNG Image",
+            "filesize": 311189,
+            "description": "An example of the quick-look plot on March 17, 2015. From top to bottom are slant TEC, rate of change of TEC, amplitude and phase scintillaiton indices.",
+            "storageIdentifier": "S3://uit-dataverseno-prod01:191756f3254-184416a57040",
+            "rootDataFileId": -1,
+            "md5": "0312950fe2bc05dc4121154d669045d3",
+            "checksum": {
+              "type": "MD5",
+              "value": "0312950fe2bc05dc4121154d669045d3"
+            },
+            "tabularData": false,
+            "creationDate": "2024-08-21",
+            "publicationDate": "2024-09-06",
+            "lastUpdateTime": "2024-09-06T07:44:16Z",
+            "fileAccessRequest": true
+          }
+        }
+      ]
+    }
+  }
+}

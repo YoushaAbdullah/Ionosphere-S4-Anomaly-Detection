@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "metric_rows_recomputed": 272,
+  "scored_models": 68,
+  "external_observations": 1938690,
+  "reference_positives": 924,
+  "computational_positive_runs": 609,
+  "independent_physical_events": false,
+  "prediction_rule": "all frozen 2019 thresholds, including strict native OCC operator",
+  "historical_reproduction": {
+    "rows": 272,
+    "confusion_count_discrepancies": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "TN": 0
+    }
+  }
+}

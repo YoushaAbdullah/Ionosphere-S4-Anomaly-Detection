@@ -1,0 +1,20 @@
+{
+  "2019": {
+    "raw_rows": 2733026,
+    "cleaned_rows": 1783960,
+    "positives": 584,
+    "observed_dates": 223,
+    "start": "2019-01-01 00:00:00",
+    "end": "2020-01-01 00:00:00",
+    "sha256": "e7b2e4882ac7c856d438b4e2210993c1a643af52abb6f59ca19c79afe175504e"
+  },
+  "2023": {
+    "raw_rows": 2930470,
+    "cleaned_rows": 1938690,
+    "positives": 924,
+    "observed_dates": 229,
+    "start": "2023-01-01 00:00:00",
+    "end": "2024-01-01 00:00:00",
+    "sha256": "e94111f1168f09e613d42c59544b1563be7f5687e2fb07fdcd8358abdd2df4ee"
+  }
+}
