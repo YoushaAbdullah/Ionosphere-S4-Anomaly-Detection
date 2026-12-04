@@ -1,0 +1,10 @@
+{
+  "frozen_sha256": "d62c0a9a03a4f3f4efe0fa9d920300e927c1094646814c5f226ac3d97243e3de",
+  "metrics_rows": 90,
+  "daily_hourly_cohorts_matched_prior_audit": true,
+  "test_rows_and_positives_verified": true,
+  "month_and_cutoff_distance_counts_verified": true,
+  "confusion_matrices_replayed_from_scores": 132,
+  "bootstrap_unit": "observed date",
+  "bootstrap_replicates": 2000
+}

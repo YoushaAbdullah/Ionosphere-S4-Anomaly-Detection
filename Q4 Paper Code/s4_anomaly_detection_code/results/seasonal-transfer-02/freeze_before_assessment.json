@@ -1,0 +1,387 @@
+{
+  "features": {
+    "without S4": [
+      "L1 CNo",
+      "L2 CNo",
+      "Azimuth_sin",
+      "Azimuth_cos",
+      "Elevation",
+      "Average of Carrier divergence",
+      "Sigma of Carrier Divergence"
+    ],
+    "with S4": [
+      "L1 CNo",
+      "L2 CNo",
+      "Azimuth_sin",
+      "Azimuth_cos",
+      "Elevation",
+      "Average of Carrier divergence",
+      "Sigma of Carrier Divergence",
+      "Corrected_S4"
+    ]
+  },
+  "window": {
+    "months": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "clock_seconds": [
+      28800,
+      86400
+    ]
+  },
+  "years": {
+    "fit": [
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019
+    ],
+    "validation": [
+      2020,
+      2021
+    ],
+    "separate_tests": [
+      2022,
+      2023
+    ]
+  },
+  "thresholds": {
+    "without S4": {
+      "LOF|BASE": {
+        "CV_F1": {
+          "threshold": 0.9898443594578963,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9849956918316185,
+          "operator": ">="
+        }
+      },
+      "OCSVM|BASE": {
+        "CV_F1": {
+          "threshold": 0.93796096579584,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9372096610505951,
+          "operator": ">="
+        }
+      },
+      "IFOREST|BASE": {
+        "CV_F1": {
+          "threshold": 0.906999549361792,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9042499014774404,
+          "operator": ">="
+        }
+      },
+      "IFOREST|PCA": {
+        "CV_F1": {
+          "threshold": 0.9304090412197339,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.916721761574716,
+          "operator": ">="
+        }
+      },
+      "IFOREST|GA_K100": {
+        "CV_F1": {
+          "threshold": 0.9272736236296979,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9219408760783555,
+          "operator": ">="
+        }
+      },
+      "XGB_sqrt_weight": {
+        "CV_F1": {
+          "threshold": 0.8034752011299133,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.6236734986305238,
+          "operator": ">="
+        }
+      },
+      "BRF_all_features": {
+        "CV_F1": {
+          "threshold": 0.9966666666666667,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9533333333333335,
+          "operator": ">="
+        }
+      },
+      "Easy_depth2": {
+        "CV_F1": {
+          "threshold": 0.653885519657764,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.6616870918800813,
+          "operator": ">="
+        }
+      },
+      "Logistic_balanced": {
+        "CV_F1": {
+          "threshold": 0.9875323517294945,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9793411885201351,
+          "operator": ">="
+        }
+      },
+      "IFOREST_PCA_GA_pair": {
+        "CV_F1": {
+          "threshold": 0.9164126099726775,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.912481338618706,
+          "operator": ">="
+        }
+      },
+      "OCC_base_trio": {
+        "CV_F1": {
+          "threshold": 0.9344024017612008,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9299917762742355,
+          "operator": ">="
+        }
+      }
+    },
+    "with S4": {
+      "LOF|BASE": {
+        "CV_F1": {
+          "threshold": 0.990365670318601,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9826434975557453,
+          "operator": ">="
+        }
+      },
+      "OCSVM|BASE": {
+        "CV_F1": {
+          "threshold": 0.9296881641046786,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9289649901442008,
+          "operator": ">="
+        }
+      },
+      "IFOREST|BASE": {
+        "CV_F1": {
+          "threshold": 0.8997256828391431,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.8943634599673168,
+          "operator": ">="
+        }
+      },
+      "IFOREST|PCA": {
+        "CV_F1": {
+          "threshold": 0.9274689149104938,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9166183718094867,
+          "operator": ">="
+        }
+      },
+      "IFOREST|GA_K100": {
+        "CV_F1": {
+          "threshold": 0.9254620400418291,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9141472829079208,
+          "operator": ">="
+        }
+      },
+      "XGB_sqrt_weight": {
+        "CV_F1": {
+          "threshold": 0.9382317662239075,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 2.8957292670384054e-06,
+          "operator": ">="
+        }
+      },
+      "BRF_all_features": {
+        "CV_F1": {
+          "threshold": 1.0,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 5e-324,
+          "operator": ">="
+        }
+      },
+      "Easy_depth2": {
+        "CV_F1": {
+          "threshold": 0.8807970779778824,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.11920292202211756,
+          "operator": ">="
+        }
+      },
+      "Logistic_balanced": {
+        "CV_F1": {
+          "threshold": 0.9965452456177314,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 8.400418301548505e-11,
+          "operator": ">="
+        }
+      },
+      "IFOREST_PCA_GA_pair": {
+        "CV_F1": {
+          "threshold": 0.9235101115034974,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9133977879289149,
+          "operator": ">="
+        }
+      },
+      "OCC_base_trio": {
+        "CV_F1": {
+          "threshold": 0.9306697859692958,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9221300160201122,
+          "operator": ">="
+        }
+      }
+    }
+  },
+  "validation_selected": {
+    "without S4": {
+      "OCC": "IFOREST_PCA_GA_pair",
+      "MCC": "XGB_sqrt_weight"
+    },
+    "with S4": {
+      "OCC": "OCSVM|BASE",
+      "MCC": "BRF_all_features"
+    }
+  },
+  "supervised": [
+    {
+      "name": "XGB_sqrt_weight",
+      "family": "XGBoost",
+      "weight_power": 0.5
+    },
+    {
+      "name": "BRF_all_features",
+      "family": "BalancedRandomForest",
+      "max_features": null
+    },
+    {
+      "name": "Easy_depth2",
+      "family": "EasyEnsemble",
+      "depth": 2
+    },
+    {
+      "family": "LogisticRegression",
+      "name": "Logistic_balanced"
+    }
+  ],
+  "occ_members": [
+    "LOF|BASE",
+    "OCSVM|BASE",
+    "IFOREST|BASE",
+    "IFOREST|PCA",
+    "IFOREST|GA_K100"
+  ],
+  "occ_ensembles": {
+    "IFOREST_PCA_GA_pair": [
+      "IFOREST|PCA",
+      "IFOREST|GA_K100"
+    ],
+    "OCC_base_trio": [
+      "LOF|BASE",
+      "OCSVM|BASE",
+      "IFOREST|BASE"
+    ]
+  },
+  "population_expectations": {
+    "Fit": [
+      3768948,
+      2217,
+      578
+    ],
+    "Validation": [
+      2384629,
+      366,
+      217
+    ],
+    "2022 test": [
+      863224,
+      94,
+      43
+    ],
+    "2023 test": [
+      1277972,
+      699,
+      99
+    ]
+  },
+  "archive_sha256": {
+    "2014": "b9170f617604549563918a4b965b08d706b1c55afc6d0d1ea34ffde426e94c36",
+    "2015": "cbab22010977b09ce018487282329a8e623ba5ed8f74e62305a5cfbf7263bd20",
+    "2016": "7a93a0bde5cdf3242e3934ef8ed7bf8a305f9a3634acd47df34c3e580bc0eec5",
+    "2017": "86d8ecba1b64b1658b326449abda710a1cb5343e11aff82b0bbb173ddb60ac8a",
+    "2018": "f0ef94042dc9b44374b21d3132607eabed65b7313d96ecfeb92bdd4ee01b55d6",
+    "2019": "e7b2e4882ac7c856d438b4e2210993c1a643af52abb6f59ca19c79afe175504e",
+    "2020": "d08d25609ad18ddc90d686510f7aaaad02a8950eb6be86d54e47102469303b2f",
+    "2021": "dd27a94a6f2706e131bdf622e2f6b6b4a78e0d3f71f8488909b18133a16743ba",
+    "2022": "896bba0d86856982d62987f3c4cf50f82dbaf1cee799d814b0be16a38478df55",
+    "2023": "e94111f1168f09e613d42c59544b1563be7f5687e2fb07fdcd8358abdd2df4ee"
+  },
+  "source_sha256": {
+    "seasonal_transfer.py": "f2b7a47a64574ec47e0faa80812b3a068c261fbe8a3ddaffd0d2c38444189d12",
+    "calibrate_2017.py": "e557bdc33e580419528b615acf4ba487c986ab9f99d9eeb7f9a4ff917c98bcff",
+    "complete_case.py": "a0d7290e22de7d422f998c0349f9cfc65d72d8dc6e894385f409ddd6e0aa664a",
+    "scintillation_anomaly_detection.ipynb": "8ebeefffd3f8607fed7042ae35e8d8c46190893aa5c6d5dd0df4c5a26d444298"
+  },
+  "audit_sha256": {
+    "date_hour.csv": "b0c83f19ff6915bf61be6313e83a016370bb2b24f3fd5ff6d647a784dc66133e",
+    "archive_inventory.csv": "b83cfde8d3bc8067e74c18387e105e2507f53e723894a17c55e81ca7d955856e"
+  },
+  "software": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "imbalanced-learn": "0.14.2",
+    "xgboost-cpu": "3.4.1"
+  },
+  "reference": {
+    "threshold": 0.2,
+    "operator": ">="
+  }
+}
