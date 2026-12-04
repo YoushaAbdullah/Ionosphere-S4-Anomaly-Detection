@@ -1,0 +1,72 @@
+[
+  {
+    "archive": "2014.zip",
+    "dataverse_file_id": 213429,
+    "dataverse_md5": "36be70208a99d3144735fafb0ddebff0",
+    "local_archive_md5": "36be70208a99d3144735fafb0ddebff0",
+    "verification": "exact archive"
+  },
+  {
+    "archive": "2015.zip",
+    "dataverse_file_id": 213430,
+    "dataverse_md5": "2dc04ea4117e5dedfafbeb30cce2e9b3",
+    "local_archive_md5": "2dc04ea4117e5dedfafbeb30cce2e9b3",
+    "verification": "exact archive"
+  },
+  {
+    "archive": "2016.zip",
+    "dataverse_file_id": 213438,
+    "dataverse_md5": "d38d440c9d820eeb4a204ff3fb4be6a6",
+    "local_archive_md5": "d38d440c9d820eeb4a204ff3fb4be6a6",
+    "verification": "exact archive"
+  },
+  {
+    "archive": "2017.zip",
+    "dataverse_file_id": 213437,
+    "dataverse_md5": "83e53e4bc5b17e28e9f09a19a32e5553",
+    "local_archive_md5": "83e53e4bc5b17e28e9f09a19a32e5553",
+    "verification": "exact archive"
+  },
+  {
+    "archive": "2018.zip",
+    "dataverse_file_id": 213432,
+    "dataverse_md5": "ce692a160f58713b9c3ef508ae6cc76c",
+    "local_archive_md5": "ce692a160f58713b9c3ef508ae6cc76c",
+    "verification": "exact archive"
+  },
+  {
+    "archive": "2019.zip",
+    "dataverse_file_id": 213435,
+    "dataverse_md5": "507ec13320c031aedaca3bbc7d98dc2d",
+    "local_archive_md5": "1e25e38bd9bf33f95120a4b78d4047bd",
+    "verification": "221 eligible CSV members byte-identical"
+  },
+  {
+    "archive": "2020.zip",
+    "dataverse_file_id": 213431,
+    "dataverse_md5": "790f36966277b3b820844cbc806c44f7",
+    "local_archive_md5": "790f36966277b3b820844cbc806c44f7",
+    "verification": "exact archive"
+  },
+  {
+    "archive": "2021.zip",
+    "dataverse_file_id": 213433,
+    "dataverse_md5": "2a51fdf9407bad41dd474291d8e88a25",
+    "local_archive_md5": "2a51fdf9407bad41dd474291d8e88a25",
+    "verification": "exact archive"
+  },
+  {
+    "archive": "2022.zip",
+    "dataverse_file_id": 213436,
+    "dataverse_md5": "fa577bef2b503a1fa8a8d78ab42c8668",
+    "local_archive_md5": "fa577bef2b503a1fa8a8d78ab42c8668",
+    "verification": "exact archive"
+  },
+  {
+    "archive": "2023.zip",
+    "dataverse_file_id": 213434,
+    "dataverse_md5": "f55799fcd0f4437185c2735a5c6fc283",
+    "local_archive_md5": "f55799fcd0f4437185c2735a5c6fc283",
+    "verification": "exact archive"
+  }
+]

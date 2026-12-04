@@ -17,6 +17,7 @@ counts](daily_confusion_counts.csv), and [error groups](error_breakdowns.csv)
 document exposure and errors. The summary distinguishes validation-selected
 models from the highest observed test F1.
 
-This snapshot archives report evidence. The original per-observation scores,
-reproduction runner, timing audit, and raw inputs are held in the execution
-workspace. The 2019-development manuscript benchmark is a separate experiment.
+The [reproduction guide](../../SEASONAL_TRANSFER.md) links the seasonal runner
+and timing audit. The full per-observation scores remain in the execution
+workspace. The raw inputs are available through the data provider. The
+2019-development manuscript benchmark is a separate experiment.

@@ -1,0 +1,11 @@
+year,archive,sha256,raw_rows,invalid_calendar_rows,invalid_calendar_detail,out_of_year_eligible_rows,pre_september_2014_eligible_rows,csv_failures,duplicate_keys,positive_duplicate_keys
+2014,S4_Comparative_Manuscript/data/2014.zip,b9170f617604549563918a4b965b08d706b1c55afc6d0d1ea34ffde426e94c36,704970,11,"{(-1, -1, -1): 11}",5,0,[],0,0
+2015,Geometry_Conditioned_S4_Detection/data/2015.zip,cbab22010977b09ce018487282329a8e623ba5ed8f74e62305a5cfbf7263bd20,1382222,0,{},0,0,[],0,0
+2016,Geometry_Conditioned_S4_Detection/data/2016.zip,7a93a0bde5cdf3242e3934ef8ed7bf8a305f9a3634acd47df34c3e580bc0eec5,462174,0,{},0,0,[],0,0
+2017,Geometry_Conditioned_S4_Detection/data/2017.zip,86d8ecba1b64b1658b326449abda710a1cb5343e11aff82b0bbb173ddb60ac8a,792543,0,{},5,0,[],0,0
+2018,Geometry_Conditioned_S4_Detection/data/2018.zip,f0ef94042dc9b44374b21d3132607eabed65b7313d96ecfeb92bdd4ee01b55d6,2774216,0,{},5,0,[],0,0
+2019,OCC_Esemble_Anomaly_Detection/data/2019.zip,e7b2e4882ac7c856d438b4e2210993c1a643af52abb6f59ca19c79afe175504e,2733026,0,{},5,0,[],0,0
+2020,Geometry_Conditioned_S4_Detection/data/2020.zip,d08d25609ad18ddc90d686510f7aaaad02a8950eb6be86d54e47102469303b2f,3251959,0,{},7,0,[],0,0
+2021,Geometry_Conditioned_S4_Detection/data/2021.zip,dd27a94a6f2706e131bdf622e2f6b6b4a78e0d3f71f8488909b18133a16743ba,2652906,0,{},5,0,[],0,0
+2022,Geometry_Conditioned_S4_Detection/data/2022.zip,896bba0d86856982d62987f3c4cf50f82dbaf1cee799d814b0be16a38478df55,2279631,0,{},8,0,[],0,0
+2023,S4_Comparative_Manuscript/data/2023.zip,e94111f1168f09e613d42c59544b1563be7f5687e2fb07fdcd8358abdd2df4ee,2930470,0,{},6,0,[],0,0
