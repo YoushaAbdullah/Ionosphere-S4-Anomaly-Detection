@@ -19,7 +19,7 @@ from data import write_json  # noqa: E402
 from evaluation import RULES, decisions, error_audit, metadata  # noqa: E402
 from external_validation import prepare  # noqa: E402
 from features import WITHOUT_S4  # noqa: E402
-from imbalance_pipeline import Config, candidates, operating_points, row_hash  # noqa: E402
+from imbalance_pipeline import Config, candidates, row_hash  # noqa: E402
 from occ_adapter import load_occ  # noqa: E402
 from run_2017_transfer import ARCHIVE_2017, forward_folds  # noqa: E402
 from tec_roti_experiment.experiment import supervised_scores  # noqa: E402
@@ -29,20 +29,13 @@ from tec_roti_experiment.signal_features import (  # noqa: E402
 from splits import development_folds  # noqa: E402
 from training import BASELINE  # noqa: E402
 
+from model_scoring import (  # noqa: E402
+    COMBINATIONS, NO_TEC_ARMS, NO_TEC_FIELDS, OCC_MEMBERS, thresholds,
+)
+
 FIELDS = (*WITHOUT_S4, ROTI)
 ARMS = {"without S4": FIELDS, "with S4": (*FIELDS, "Corrected_S4")}
-NO_TEC_FIELDS = tuple(name for name in WITHOUT_S4 if name != TEC)
-NO_TEC_ARMS = {"without S4": NO_TEC_FIELDS,
-               "with S4": (*NO_TEC_FIELDS, "Corrected_S4")}
 FULL_COHORT = "all original quality-screened observations; no TEC or ROTI"
-OCC_MEMBERS = (
-    "LOF|BASE", "OCSVM|BASE", "IFOREST|BASE", "IFOREST|PCA",
-    "IFOREST|GA_K100",
-)
-COMBINATIONS = {
-    "IFOREST_PCA_GA_pair": ("IFOREST|PCA", "IFOREST|GA_K100"),
-    "OCC_base_trio": ("LOF|BASE", "OCSVM|BASE", "IFOREST|BASE"),
-}
 
 
 def complete_mask(frame):
@@ -91,17 +84,6 @@ def score_arm(train, test, occ, columns, specs, stage, number):
     if not scores.index.equals(test.index):
         raise ValueError("Model scoring changed the paired row order.")
     return scores
-
-
-def thresholds(y, scores):
-    rules = {}
-    for name, values in scores.items():
-        cutoffs = operating_points(y, values.to_numpy(), Config())
-        rules[name] = {
-            rule: {"threshold": cutoffs[rule], "operator": ">="}
-            for rule in RULES
-        }
-    return rules
 
 
 def development_period(frame, year):

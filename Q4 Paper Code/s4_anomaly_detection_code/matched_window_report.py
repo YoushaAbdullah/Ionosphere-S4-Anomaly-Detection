@@ -4,7 +4,9 @@ import argparse
 from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile
 
-from calibration_report import ARMS, GROUPS, INK, NAMES, PALETTE, RULES, TITLES
+from calibration_report import RULES, TITLES
+from comparison_tables import ARMS, GROUPS, INK, LIGHT, NAMES, PALETTE, f1_str
+from comparison_tables import result_page as comparison_page
 from calibrate_2017 import read_json, sha256, write_json
 
 import matplotlib.pyplot as plt
@@ -13,8 +15,6 @@ import numpy as np
 import pandas as pd
 
 COHORTS = ("2017 test", "2023 test")
-BASE = "#e8eff5"
-LIGHT = "#f5f8fb"
 
 
 def audited_inputs(run):
@@ -69,10 +69,6 @@ def summary_rows(metrics, selected):
     return pd.concat(entries, ignore_index=True)
 
 
-def f1_str(value, positives):
-    return "—" if not positives or pd.isna(value) else f"{value:.4f}"
-
-
 def overview(frozen, pop, top):
     fig = plt.figure(figsize=(13, 7.4), facecolor=LIGHT)
     fig.text(.06, .91, "Can a late-2017 S4 detector transfer to 2023?",
@@ -119,55 +115,10 @@ def overview(frozen, pop, top):
 def result_page(metrics, frozen, pop, family, rule, *, cohorts=COHORTS,
                 selection_key="2017_selected", selection_label="2017",
                 titles=TITLES):
-    names = GROUPS[family]
-    cells = tuple((cohort, arm) for cohort in cohorts for arm in ARMS)
-    frame = metrics.loc[metrics.Threshold_Method.eq(rule)]
-    grid = frame.set_index(["Cohort", "Feature_set", "Model"]).sort_index()
-    figure, axis = plt.subplots(figsize=(13, 6.5), layout="constrained")
-    axis.axis("off")
-    labels = ["Model", *(f"{cohort}\n{arm.title()}" for cohort, arm in cells)]
-    data = []
-    for model in names:
-        row = [NAMES[model]]
-        for cohort, arm in cells:
-            result = grid.loc[cohort, arm, model]
-            star = "*" if frozen[selection_key][arm][family] == model else ""
-            score = f1_str(result.F1, result.TP + result.FN)
-            row.append(
-                f"F1 {score}{star}\n"
-                f"{int(result.TP):,} caught  ·  {int(result.FP):,} false alarms\n"
-                f"{int(result.FN):,} missed"
-            )
-        data.append(row)
-    table = axis.table(cellText=data, colLabels=labels, cellLoc="center",
-                       colWidths=[.22, .195, .195, .195, .195],
-                       bbox=[.005, .19, .99, .66])
-    table.auto_set_font_size(False)
-    table.set_fontsize(10)
-    for (r, c), cell in table.get_celld().items():
-        cell.set_edgecolor("white")
-        if r == 0:
-            cell.set_facecolor(INK if c == 0 else PALETTE[cells[c - 1][1]])
-            cell.set_text_props(weight="bold", color="white")
-        else:
-            cell.set_facecolor(LIGHT if r % 2 == 0 else BASE)
-            if c:
-                cohort, arm = cells[c - 1]
-                val = grid.loc[cohort, arm, names[r - 1]]
-                maximum = grid.loc[(cohort, arm), :].reindex(names)["F1"].max()
-                if val.TP + val.FN and val.F1 == maximum:
-                    cell.set_facecolor("#d1e9e5")
-                    cell.set_text_props(weight="bold")
-        if c == 0:
-            cell.set_text_props(ha="left")
-    axis.text(.01, .94, f"{family} · {titles[rule]}",
-              fontsize=20, weight="bold", color=INK)
-    counts = "  ·  ".join(f"{r.cohort}: {r.positives} exceedances" for r in pop.itertuples())
-    axis.text(.01, .115, counts + f"   |   * selected on {selection_label} validation F1",
-              fontsize=10, color=INK)
-    axis.text(.01, .055, "Green cells show the highest observed F1 within each column.",
-              fontsize=10, color="#49617b")
-    return figure
+    return comparison_page(
+        metrics, frozen, pop, family, rule, cohorts=cohorts,
+        selection_key=selection_key, selection_label=selection_label, titles=titles,
+    )
 
 
 def alarm_tradeoff(top):

@@ -15,13 +15,7 @@ for name in ("OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "OMP_NUM_THREADS"):
 import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 
-from archive import (  # noqa: E402
-    external_components, load_assessment, load_development,
-)
 from data import read_json, sha256, write_json  # noqa: E402
-from ensembles import (  # noqa: E402
-    BLENDS, blend_scores, required_members, tail_evidence,
-)
 from evaluation import COUNTS, RULES, decisions, error_audit  # noqa: E402
 from imbalance_pipeline import Config, operating_points  # noqa: E402
 
@@ -77,6 +71,9 @@ def main():
 
 
 def run(base, with_s4, output, train=None, test=None):
+    from archive import external_components, load_assessment, load_development
+    from ensembles import blend_scores, required_members, tail_evidence
+
     # 1. Fit or verify the shared component models on the five 2017 folds.
     output = output.resolve()
     output.mkdir(parents=True, exist_ok=False)
@@ -146,6 +143,8 @@ def write_development_scores(output, identity, pooled):
 
 
 def freeze(base, output, identity, pooled, source_settings, hashes):
+    from ensembles import BLENDS, required_members
+
     y = identity["LABEL"].to_numpy()
     settings = {}
     for model, score in pooled.items():
@@ -194,6 +193,8 @@ def freeze(base, output, identity, pooled, source_settings, hashes):
 
 
 def evaluate_blends(output, rows, components, frozen):
+    from ensembles import blend_scores
+
     metrics, errors = [], []
     scores = output / "ensemble_scores"
     scores.mkdir()

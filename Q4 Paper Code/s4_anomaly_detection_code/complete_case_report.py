@@ -15,30 +15,16 @@ import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 
 from complete_case import ARMS, RULES, SHARED, sha256  # noqa: E402
+from comparison_tables import INK, NAMES, PALETTE  # noqa: E402
 
 ARCHIVE = SHARED / "runs/s4-exclusion-01/all_metrics.csv"
-NAMES = {
-    "BRF_all_features": "Balanced Random Forest",
-    "Easy_depth2": "EasyEnsemble",
-    "XGB_sqrt_weight": "Weighted XGBoost",
-    "Logistic_balanced": "Logistic regression",
-    "LOF|BASE": "Local Outlier Factor",
-    "OCSVM|BASE": "One-Class SVM",
-    "IFOREST|BASE": "Isolation Forest",
-    "IFOREST|PCA": "Isolation Forest PCA",
-    "IFOREST|GA_K100": "Isolation Forest GA",
-    "IFOREST_PCA_GA_pair": "Isolation Forest PCA–GA pair",
-    "OCC_base_trio": "One-class base trio",
-}
 RULE_NAMES = {
     "CV_F1": "Frozen F1 cutoff",
     "CV_FPR_0.1pct": "Frozen 0.1% development FPR cutoff",
 }
 METRICS = ("TP", "FP", "FN", "TN", "Precision", "Recall", "F1", "FPR",
            "Accuracy", "Average_Precision", "ROC_AUC")
-PALETTE = {"without S4": "#0b796d", "with S4": "#315692"}
 GRAY = "#a4b1c4"
-INK = "#172940"
 
 
 def plain(axis):

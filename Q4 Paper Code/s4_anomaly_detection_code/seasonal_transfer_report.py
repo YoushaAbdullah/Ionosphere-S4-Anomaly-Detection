@@ -4,9 +4,9 @@ import argparse
 from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile
 
-from calibration_report import ARMS, FIELDS, GROUPS, INK, NAMES, PALETTE, RULES
-from complete_case import read_json, sha256, write_json
-from matched_window_report import result_page
+from comparison_tables import ARMS, FIELDS, GROUPS, INK, NAMES, PALETTE, result_page
+from data import read_json, sha256, write_json
+from evaluation import RULES
 
 import matplotlib.pyplot as plt
 from matplotlib.backends.backend_pdf import PdfPages

@@ -17,11 +17,11 @@ flowchart TD
 
 | Step | Code | Inputs and outputs |
 | --- | --- | --- |
-| 1. Prepare | [`seasonal_transfer.py`](seasonal_transfer.py) | Verifies ZIP hashes against the timing inventory, reuses the OCC notebook loading and quality-screen cells, applies the seasonal window, and matches audited date-hour totals. |
+| 1. Prepare | [`seasonal_inputs.py`](seasonal_inputs.py) | Verifies ZIP hashes against the timing inventory, reuses the OCC notebook loading and quality-screen cells, applies the seasonal window, and matches audited date-hour totals. |
 | 2. Fit | [`seasonal_transfer.py`](seasonal_transfer.py), [`occ_adapter.py`](../S4_Comparative_Manuscript/occ_adapter.py), [supervised fitting helpers](../S4_Comparative_Manuscript/tec_roti_experiment/experiment.py) | Fits the models on 2014–2019 and saves their 2020–2021 validation scores for each feature arm. The shared helpers handle training-only preprocessing and batched scoring. |
-| 3. Freeze | [`complete_case.py`](complete_case.py), [`seasonal_transfer.py`](seasonal_transfer.py) | Computes each model’s validation-F1 and nominal 0.1% FPR cutoffs. Writes the selected models, thresholds and operators, feature lists, cohort expectations, and input and source hashes to `numerical/freeze_before_assessment.json`. |
-| 4. Score | [`calibrate_2017.py`](calibrate_2017.py), [`evaluation.py`](../S4_Comparative_Manuscript/evaluation.py) | Reuses the captured fits to score 2022 and 2023 separately. Saves scores and observation keys, verifies the direct S4 cutoff, and reconciles monthly and signed-distance errors with the overall confusion counts. |
-| 5. Report | [`seasonal_transfer_report.py`](seasonal_transfer_report.py), [`matched_window_report.py`](matched_window_report.py) | Replays saved validation and test decisions, computes F1 intervals from 2,000 resamples of observed dates, and builds the PDF, figures, tables, verification record, and ZIP under `report/`. |
+| 3. Freeze | [`model_scoring.py`](model_scoring.py), [`seasonal_transfer.py`](seasonal_transfer.py) | Computes each model’s validation-F1 and nominal 0.1% FPR cutoffs. Writes the selected models, thresholds and operators, feature lists, cohort expectations, and input and source hashes to `numerical/freeze_before_assessment.json`. |
+| 4. Score | [`model_scoring.py`](model_scoring.py), [`evaluation.py`](../S4_Comparative_Manuscript/evaluation.py) | Reuses the captured fits to score 2022 and 2023 separately. Saves scores and observation keys, verifies the direct S4 cutoff, and reconciles monthly and signed-distance errors with the overall confusion counts. |
+| 5. Report | [`seasonal_transfer_report.py`](seasonal_transfer_report.py), [`comparison_tables.py`](comparison_tables.py) | Replays saved validation and test decisions, computes F1 intervals from 2,000 resamples of observed dates, and builds the PDF, figures, tables, verification record, and ZIP under `report/`. |
 
 ## Predictors and model design
 
@@ -30,7 +30,7 @@ flowchart TD
   arm uses L1 and L2 carrier-to-noise densities, sine and cosine of satellite
   azimuth, elevation, and the mean and standard deviation of carrier divergence.
   The with-S4 arm adds corrected S4. The shared feature lists and model
-  configurations are defined in [`complete_case.py`](complete_case.py).
+  configurations are defined in [`model_scoring.py`](model_scoring.py).
 - **One-class models.** LOF, One-Class SVM, and base Isolation Forest fit on
   up to 5,000 date-sampled training normals. Isolation Forest also runs on PCA
   and GA-selected representations. A separate sample of up to 2,000 training
@@ -55,6 +55,6 @@ flowchart TD
 | `runs/<new-run>/numerical/` | Local scores, observation IDs and reference labels, validation metrics, frozen decisions, and assessment results. |
 | `runs/<new-run>/report/` | Local visual report and tables, checksums, and downloadable ZIP. |
 
-The dispatcher also supports `calendar-matched` and the earlier 2017
-score-fusion entry point. Their protocols and commands are described in the
-[project README](README.md).
+The seasonal dispatch calls the seasonal runner and report directly. Shared
+helpers provide model scoring and table rendering across workflows. Earlier
+experiment runners are separate entry points.

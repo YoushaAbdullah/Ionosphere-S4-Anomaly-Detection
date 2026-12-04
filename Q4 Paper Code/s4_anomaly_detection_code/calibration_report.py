@@ -8,20 +8,17 @@ import matplotlib
 
 matplotlib.use("Agg")
 
-from calibrate_2017 import MCC_NAMES, OCC_NAMES, OLD_F1, sha256, read_json, write_json
-from complete_case_report import NAMES, PALETTE, INK, plain
+from calibrate_2017 import OLD_F1, sha256, read_json, write_json
+from comparison_tables import ARMS, FIELDS, GROUPS, INK, NAMES, PALETTE
+from complete_case_report import plain
 import matplotlib.pyplot as plt
 from matplotlib.backends.backend_pdf import PdfPages
 import numpy as np
 import pandas as pd
 
-GROUPS = {"OCC": OCC_NAMES, "MCC": MCC_NAMES}
-ARMS = ("without S4", "with S4")
 RULES = ("CV_F1", "CV_FPR_0.1pct")
 TITLES = {"CV_F1": "2017 calibration F1 cutoff",
           "CV_FPR_0.1pct": "2017 calibration 0.1% FPR cutoff"}
-FIELDS = ("TP", "FP", "FN", "TN", "Precision", "Recall", "F1", "FPR",
-          "Accuracy", "Average_Precision", "ROC_AUC", "threshold")
 
 
 def replay(run, metrics, settings):

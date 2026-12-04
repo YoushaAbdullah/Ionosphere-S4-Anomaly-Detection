@@ -74,9 +74,12 @@ MPLBACKEND=Agg ../S4_Comparative_Manuscript/.venv/bin/python \
   --output runs/seasonal-transfer-reproduction
 ```
 
-`seasonal_transfer.py` implements the partition and filename-year rules,
-fits the existing candidate models, freezes the thresholds and saves
-per-observation scores and metadata under `numerical/`.
-`seasonal_transfer_report.py` verifies the confusion matrices, computes F1
-intervals by resampling observed dates, and packages the visual report and
-CSV tables under `report/`.
+[`seasonal_inputs.py`](seasonal_inputs.py) prepares the audited cohorts.
+[`seasonal_transfer.py`](seasonal_transfer.py) runs fitting, validation,
+freezing, and test assessment. [`model_scoring.py`](model_scoring.py) holds the
+shared configuration and scoring helpers. The runner saves per-observation
+scores and metadata under `numerical/`.
+[`seasonal_transfer_report.py`](seasonal_transfer_report.py) replays confusion
+matrices, computes date-bootstrap F1 intervals, and saves the report and
+tables under `report/`. See the [architecture guide](ARCHITECTURE.md) for the
+full execution order.

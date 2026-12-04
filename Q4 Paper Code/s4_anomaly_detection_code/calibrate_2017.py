@@ -4,45 +4,21 @@ import argparse
 from pathlib import Path
 
 from complete_case import (
-    ARCHIVE_2017, ARCHIVE_2023, BASELINE, COMBINATIONS, Config, NO_TEC_ARMS,
-    OCC_MEMBERS, SHARED, candidates, check_reference, decisions,
+    ARCHIVE_2017, ARCHIVE_2023, BASELINE, Config, SHARED,
+    candidates, check_reference, decisions,
     development_period, error_audit, load_occ, metadata, prepare, read_json,
     sha256, write_json,
 )
-from complete_case import thresholds as calibrate_thresholds
-from tec_roti_experiment.experiment import (
-    fit_supervised_model, predict_supervised,
+from model_scoring import (
+    COMBINATIONS, MCC_NAMES, NO_TEC_ARMS, OCC_MEMBERS, OCC_NAMES,
+    add_ensembles, predict, thresholds as calibrate_thresholds,
 )
+from tec_roti_experiment.experiment import fit_supervised_model, predict_supervised
 
 import numpy as np
 import pandas as pd
 
-OCC_NAMES = (*OCC_MEMBERS, *COMBINATIONS)
-MCC_NAMES = ("XGB_sqrt_weight", "BRF_all_features", "Easy_depth2",
-             "Logistic_balanced")
 OLD_F1 = "Prior_pooled_F1_same_fit"
-
-
-def add_ensembles(scores):
-    for name, members in COMBINATIONS.items():
-        scores[name] = scores.loc[:, list(members)].mean(axis=1)
-    return scores
-
-
-def predict(occ, models, frame, columns):
-    query = frame.loc[:, list(columns)]
-    members = {}
-    transformed = None
-    for name, fit in occ["CAPTURED_FITS"].items():
-        model, algorithm, representation, imputer, scaler, center, scale = fit
-        if transformed is None:
-            transformed = scaler.transform(imputer.transform(query))
-        represented = occ["transform_representation"](transformed, representation)
-        scores = occ["score_batches"](model, represented, algorithm)
-        members[name] = occ["normalize_scores"](scores, center, scale)
-    members.update({name: predict_supervised(model, query)
-                    for name, model in models.items()})
-    return add_ensembles(pd.DataFrame(members, index=frame.index))
 
 
 def chronological_split(development):
