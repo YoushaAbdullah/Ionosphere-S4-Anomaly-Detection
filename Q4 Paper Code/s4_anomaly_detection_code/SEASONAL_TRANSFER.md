@@ -51,8 +51,8 @@ and quality screens, including the invalid-date sentinel check for 2014.
 The recorded run used the original project ZIP for 2019. DataverseNO file
 `213435` contains the same 221 usable CSVs with different packaging. To use the
 public ZIP, verify its SHA-256 and prepare a local copy of the audited inputs
-with that verified fingerprint. Run the next block with
-`audit=runs/seasonal-public-audit` in that case.
+with that verified fingerprint. Run both blocks in the same shell so the
+second command uses the verified public audit.
 
 ```bash
 public_2019=../OCC_Esemble_Anomaly_Detection/data/2019.zip
@@ -63,6 +63,7 @@ if printf '%s  %s\n' "$public_sha" "$public_2019" | sha256sum -c -; then
   sed "s/e7b2e4882ac7c856d438b4e2210993c1a643af52abb6f59ca19c79afe175504e/$public_sha/" \
     results/seasonal-transfer-audit/archive_inventory.csv \
     > runs/seasonal-public-audit/archive_inventory.csv
+  audit=runs/seasonal-public-audit
 fi
 ```
 
