@@ -17,7 +17,7 @@ q4_paper_results/
 *.class
 
 # Optional locally supplied paper; reference DOI is documented instead.
-Q4 Paper Code/OCC_Esemble_Anomaly_Detection/references/*.pdf
+Scintillation Detection/OCC_Esemble_Anomaly_Detection/references/*.pdf
 
 # Locally supplied dissertation example and verbatim working extracts.
-Q4 Paper Code/Dissertation_Writing/references/
+Scintillation Detection/Dissertation_Writing/references/

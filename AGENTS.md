@@ -4,13 +4,13 @@
 
 The canonical home of the OCC Study III project is:
 
-**`Q4 Paper Code/OCC_Esemble_Anomaly_Detection/`**
+**`Scintillation Detection/OCC_Esemble_Anomaly_Detection/`**
 
 For any request about OCC ensembles, the 2019 S4 benchmark, `run_experiment.py`,
 its notebook, or its outputs, read in this order before analysing or changing files:
 
 1. This root `AGENTS.md`.
-2. `Q4 Paper Code/OCC_Esemble_Anomaly_Detection/PROJECT_CONTEXT.md`, completely.
+2. `Scintillation Detection/OCC_Esemble_Anomaly_Detection/PROJECT_CONTEXT.md`, completely.
 3. For manuscript planning/writing, literature reviews, research-direction advice,
    or journal submissions, also read that folder's
    `Q4_S4_Paper_Writing_Rules.md` completely. It contains journal requirements,
@@ -25,9 +25,9 @@ If an applicable instruction file is missing, report it before changing the proj
 ## Dissertation writing
 
 For dissertation planning, drafting, revision or structural review, read
-[`Q4 Paper Code/Dissertation_Writing/Dissertation.md`](Q4%20Paper%20Code/Dissertation_Writing/Dissertation.md)
+[`Scintillation Detection/Dissertation_Writing/Dissertation.md`](Scintillation%20Detection/Dissertation_Writing/Dissertation.md)
 completely, followed by its linked
-[`SOURCE_HEADING_REGISTER.md`](Q4%20Paper%20Code/Dissertation_Writing/SOURCE_HEADING_REGISTER.md).
+[`SOURCE_HEADING_REGISTER.md`](Scintillation%20Detection/Dissertation_Writing/SOURCE_HEADING_REGISTER.md).
 These derive the supplied `FINAL.pdf` example's seven-chapter structure, paragraph
 and sentence functions, visual storytelling, 31 table roles, 16 figure roles and
 eight appendices. Use original wording and the owner's verified S4 evidence;
@@ -40,8 +40,13 @@ PDF and verbatim extracts local and ignored. Do not create a nested agent file.
 
 ## Repository layout and workspace hygiene
 
+For the unified 2017-to-2023 one-class, supervised and score-fusion
+experiment, read
+[`Scintillation Detection/s4_anomaly_detection_code/PROJECT_CONTEXT.md`](Scintillation%20Detection/s4_anomaly_detection_code/PROJECT_CONTEXT.md).
+Its numbered `pipeline.py` is the entry point for this study.
+
 For the separate **supervised imbalance-learning experiment**, read
-`Q4 Paper Code/Imbalanced_S4_Classification/PROJECT_CONTEXT.md` and its `README.md`.
+`Scintillation Detection/Imbalanced_S4_Classification/PROJECT_CONTEXT.md` and its `README.md`.
 Its modelling source is `imbalance_pipeline.py`; the first twelve notebook cells
 are inherited unchanged from OCC. The owner requires the same nine predictors
 including Corrected_S4. Both-class fitting is a separate supervised regime, not
@@ -52,7 +57,7 @@ previously evaluated historical holdout, not genuinely untouched data.
 For literature/manuscript work also follow the paper-writing guide
 linked above. Never infer a physical-event claim from S4-reference agreement.
 
-- Keep each experiment self-contained under its named directory in `Q4 Paper Code/`.
+- Keep each experiment self-contained under its named directory in `Scintillation Detection/`.
 - Keep its runner, notebook, dependency files, citation, docs, tests, local references,
   and curated results together. Do not scatter experiment files at repository root.
 - Root files are limited to this router, the repository README, and shared Git/CI

@@ -8,7 +8,7 @@ The version-controlled 2019 outputs are historical results from the completed cl
 
 ## Canonical location and Codex context
 
-All experiment files now live under `Q4 Paper Code/OCC_Esemble_Anomaly_Detection/`.
+All experiment files now live under `Scintillation Detection/OCC_Esemble_Anomaly_Detection/`.
 Run commands from that directory; the repository root contains only the project
 index, Codex router and shared Git/CI configuration. The runner finds its source
 notebook and dependency lock relative to its own file. Relative output paths stay
@@ -71,7 +71,7 @@ Regeneration is not necessary to run the experiment and should be reviewed as an
 
 ## Run modes
 
-From the experiment root (`Q4 Paper Code/OCC_Esemble_Anomaly_Detection`), after installing dependencies and obtaining the original archive:
+From the experiment root (`Scintillation Detection/OCC_Esemble_Anomaly_Detection`), after installing dependencies and obtaining the original archive:
 
 ```bash
 # Validate exact archive identity, first CSV schema, pinned dependencies, and JDK.

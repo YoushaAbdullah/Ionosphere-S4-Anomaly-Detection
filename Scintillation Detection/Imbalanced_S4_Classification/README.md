@@ -167,7 +167,7 @@ use and retain outputs before an ephemeral environment expires.
 From the repository root:
 
 ```bash
-cd 'Q4 Paper Code/Imbalanced_S4_Classification'
+cd 'Scintillation Detection/Imbalanced_S4_Classification'
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install --require-hashes -r requirements.txt
@@ -193,7 +193,7 @@ Use a Linux CPU runtime with adequate RAM, then:
 
 ```python
 !git clone https://github.com/YoushaAbdullah/Ionosphere-S4-Anomaly-Detection.git
-%cd "Ionosphere-S4-Anomaly-Detection/Q4 Paper Code/Imbalanced_S4_Classification"
+%cd "Ionosphere-S4-Anomaly-Detection/Scintillation Detection/Imbalanced_S4_Classification"
 !pip -q install uv==0.13.9
 !uv python install 3.12.14
 !uv venv --python 3.12.14 .venv

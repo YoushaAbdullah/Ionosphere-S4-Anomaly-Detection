@@ -63,7 +63,7 @@ Use **Python 3.12** (recorded: 3.12.14), a full **Java JDK 21** (recorded: 21.0.
 
    ```bash
    git clone https://github.com/YoushaAbdullah/Ionosphere-S4-Anomaly-Detection.git
-   cd "Ionosphere-S4-Anomaly-Detection/Q4 Paper Code/OCC_Esemble_Anomaly_Detection"
+   cd "Ionosphere-S4-Anomaly-Detection/Scintillation Detection/OCC_Esemble_Anomaly_Detection"
    ```
 
 2. Install a full JDK and verify `java -version`. For Ubuntu/Debian:
@@ -100,7 +100,7 @@ No commit or push is needed to execute the code. The portable runner executes th
 
 1. Connect this repository to a Codex Cloud task and check out the version you want to reproduce.
 2. Provide `2019.zip` in the task workspace, or download it through an authorized Drive connection; do not commit the raw data. Check that the environment has adequate RAM/disk, Python 3.12, a full JDK 21, and access to PyPI/Maven.
-3. Enter `Q4 Paper Code/OCC_Esemble_Anomaly_Detection`, then follow local steps 3–5 in the cloud terminal. If shell activation does not persist between calls, invoke `.venv/bin/python` explicitly.
+3. Enter `Scintillation Detection/OCC_Esemble_Anomaly_Detection`, then follow local steps 3–5 in the cloud terminal. If shell activation does not persist between calls, invoke `.venv/bin/python` explicitly.
 4. Keep the task alive until the manifest says `completed`; download the output ZIP or save outputs before the temporary environment expires.
 
 ## Run on Google Colab
@@ -111,7 +111,7 @@ The pinned subprocess route avoids changing Colab's shared Python packages and p
 
    ```python
    !git clone https://github.com/YoushaAbdullah/Ionosphere-S4-Anomaly-Detection.git
-   %cd "Ionosphere-S4-Anomaly-Detection/Q4 Paper Code/OCC_Esemble_Anomaly_Detection"
+   %cd "Ionosphere-S4-Anomaly-Detection/Scintillation Detection/OCC_Esemble_Anomaly_Detection"
    !pip -q install uv==0.13.9
    !uv python install 3.12.14
    !uv venv --python 3.12.14 .venv
@@ -130,11 +130,11 @@ The pinned subprocess route avoids changing Colab's shared Python packages and p
 
 4. Download the notebook and generated result archive from the Files sidebar. Colab can disconnect or exhaust RAM; use a suitable runtime and retain outputs before it is recycled.
 
-For interactive viewing, the source notebook also has an [Open in Colab link](https://colab.research.google.com/github/YoushaAbdullah/Ionosphere-S4-Anomaly-Detection/blob/main/Q4%20Paper%20Code/OCC_Esemble_Anomaly_Detection/scintillation_anomaly_detection.ipynb). Its original upload cell works in Colab, but the isolated runner above is the supported pinned reproduction route.
+For interactive viewing, the source notebook also has an [Open in Colab link](https://colab.research.google.com/github/YoushaAbdullah/Ionosphere-S4-Anomaly-Detection/blob/main/Scintillation%20Detection/OCC_Esemble_Anomaly_Detection/scintillation_anomaly_detection.ipynb). Its original upload cell works in Colab, but the isolated runner above is the supported pinned reproduction route.
 
 ## Reproducibility and experiment contents
 
-All paths below are relative to `Q4 Paper Code/OCC_Esemble_Anomaly_Detection`:
+All paths below are relative to `Scintillation Detection/OCC_Esemble_Anomaly_Detection`:
 
 ```text
 PROJECT_CONTEXT.md                                 # Consolidated project, code and research rules

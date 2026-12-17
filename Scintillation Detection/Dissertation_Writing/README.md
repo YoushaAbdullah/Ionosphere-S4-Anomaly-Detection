@@ -26,7 +26,7 @@ To regenerate the source profile, supply the identical uploaded PDF locally at
 repository root:
 
 ```bash
-python 'Q4 Paper Code/Dissertation_Writing/tools/audit_source.py'
+python 'Scintillation Detection/Dissertation_Writing/tools/audit_source.py'
 ```
 
 The script resolves files relative to its location and can also run from another
