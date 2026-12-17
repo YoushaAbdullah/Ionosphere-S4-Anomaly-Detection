@@ -1,0 +1,229 @@
+[
+  {
+    "stage": "external_2023_frozen_2019_fit",
+    "candidate": {
+      "name": "BRF_all_features",
+      "family": "BalancedRandomForest",
+      "max_features": null
+    },
+    "training_rows": 1511218,
+    "training_positives": 465,
+    "train_identity_sha256": "ab4cc0886c5f4e6d3f806800b0cb903f6a8ad3533a7490c7cd59f6a559363127",
+    "evaluation_identity_sha256": "545e629398ff8af1a7c5e5fc474d6cdbb91dc5006c78a96d9c597cf4fcf1f95d",
+    "fit_and_score_seconds": 95.71265824999136,
+    "imputation_medians": [
+      50.2169,
+      42.3354,
+      -0.04497417694284999,
+      -0.32362678636108283,
+      41.42715,
+      -11.0633,
+      0.04109440351191389,
+      6.7631,
+      0.0446
+    ],
+    "parameters": {
+      "memory": null,
+      "steps": [
+        [
+          "simpleimputer",
+          "SimpleImputer(keep_empty_features=True, strategy='median')"
+        ],
+        [
+          "balancedrandomforestclassifier",
+          "BalancedRandomForestClassifier(max_features=None, n_estimators=300, n_jobs=1,\n                               random_state=42)"
+        ]
+      ],
+      "transform_input": null,
+      "verbose": false,
+      "simpleimputer": "SimpleImputer(keep_empty_features=True, strategy='median')",
+      "balancedrandomforestclassifier": "BalancedRandomForestClassifier(max_features=None, n_estimators=300, n_jobs=1,\n                               random_state=42)",
+      "simpleimputer__add_indicator": false,
+      "simpleimputer__copy": true,
+      "simpleimputer__fill_value": null,
+      "simpleimputer__keep_empty_features": true,
+      "simpleimputer__missing_values": NaN,
+      "simpleimputer__strategy": "median",
+      "balancedrandomforestclassifier__bootstrap": false,
+      "balancedrandomforestclassifier__ccp_alpha": 0.0,
+      "balancedrandomforestclassifier__class_weight": null,
+      "balancedrandomforestclassifier__criterion": "gini",
+      "balancedrandomforestclassifier__max_depth": null,
+      "balancedrandomforestclassifier__max_features": null,
+      "balancedrandomforestclassifier__max_leaf_nodes": null,
+      "balancedrandomforestclassifier__max_samples": null,
+      "balancedrandomforestclassifier__min_impurity_decrease": 0.0,
+      "balancedrandomforestclassifier__min_samples_leaf": 1,
+      "balancedrandomforestclassifier__min_samples_split": 2,
+      "balancedrandomforestclassifier__min_weight_fraction_leaf": 0.0,
+      "balancedrandomforestclassifier__monotonic_cst": null,
+      "balancedrandomforestclassifier__n_estimators": 300,
+      "balancedrandomforestclassifier__n_jobs": 1,
+      "balancedrandomforestclassifier__oob_score": false,
+      "balancedrandomforestclassifier__random_state": 42,
+      "balancedrandomforestclassifier__replacement": true,
+      "balancedrandomforestclassifier__sampling_strategy": "all",
+      "balancedrandomforestclassifier__verbose": 0,
+      "balancedrandomforestclassifier__warm_start": false
+    }
+  },
+  {
+    "stage": "external_2023_frozen_2019_fit",
+    "candidate": {
+      "name": "Easy_depth2",
+      "family": "EasyEnsemble",
+      "depth": 2
+    },
+    "training_rows": 1511218,
+    "training_positives": 465,
+    "train_identity_sha256": "ab4cc0886c5f4e6d3f806800b0cb903f6a8ad3533a7490c7cd59f6a559363127",
+    "evaluation_identity_sha256": "545e629398ff8af1a7c5e5fc474d6cdbb91dc5006c78a96d9c597cf4fcf1f95d",
+    "fit_and_score_seconds": 22.134973462001653,
+    "imputation_medians": [
+      50.2169,
+      42.3354,
+      -0.04497417694284999,
+      -0.32362678636108283,
+      41.42715,
+      -11.0633,
+      0.04109440351191389,
+      6.7631,
+      0.0446
+    ],
+    "parameters": {
+      "memory": null,
+      "steps": [
+        [
+          "simpleimputer",
+          "SimpleImputer(keep_empty_features=True, strategy='median')"
+        ],
+        [
+          "easyensembleclassifier",
+          "EasyEnsembleClassifier(estimator=AdaBoostClassifier(estimator=DecisionTreeClassifier(max_depth=2,\n                                                                                     random_state=42),\n                                                    random_state=42),\n                       n_jobs=1, random_state=42)"
+        ]
+      ],
+      "transform_input": null,
+      "verbose": false,
+      "simpleimputer": "SimpleImputer(keep_empty_features=True, strategy='median')",
+      "easyensembleclassifier": "EasyEnsembleClassifier(estimator=AdaBoostClassifier(estimator=DecisionTreeClassifier(max_depth=2,\n                                                                                     random_state=42),\n                                                    random_state=42),\n                       n_jobs=1, random_state=42)",
+      "simpleimputer__add_indicator": false,
+      "simpleimputer__copy": true,
+      "simpleimputer__fill_value": null,
+      "simpleimputer__keep_empty_features": true,
+      "simpleimputer__missing_values": NaN,
+      "simpleimputer__strategy": "median",
+      "easyensembleclassifier__estimator__estimator__ccp_alpha": 0.0,
+      "easyensembleclassifier__estimator__estimator__class_weight": null,
+      "easyensembleclassifier__estimator__estimator__criterion": "gini",
+      "easyensembleclassifier__estimator__estimator__max_depth": 2,
+      "easyensembleclassifier__estimator__estimator__max_features": null,
+      "easyensembleclassifier__estimator__estimator__max_leaf_nodes": null,
+      "easyensembleclassifier__estimator__estimator__min_impurity_decrease": 0.0,
+      "easyensembleclassifier__estimator__estimator__min_samples_leaf": 1,
+      "easyensembleclassifier__estimator__estimator__min_samples_split": 2,
+      "easyensembleclassifier__estimator__estimator__min_weight_fraction_leaf": 0.0,
+      "easyensembleclassifier__estimator__estimator__monotonic_cst": null,
+      "easyensembleclassifier__estimator__estimator__random_state": 42,
+      "easyensembleclassifier__estimator__estimator__splitter": "best",
+      "easyensembleclassifier__estimator__estimator": "DecisionTreeClassifier(max_depth=2, random_state=42)",
+      "easyensembleclassifier__estimator__learning_rate": 1.0,
+      "easyensembleclassifier__estimator__n_estimators": 50,
+      "easyensembleclassifier__estimator__random_state": 42,
+      "easyensembleclassifier__estimator": "AdaBoostClassifier(estimator=DecisionTreeClassifier(max_depth=2,\n                                                    random_state=42),\n                   random_state=42)",
+      "easyensembleclassifier__n_estimators": 10,
+      "easyensembleclassifier__n_jobs": 1,
+      "easyensembleclassifier__random_state": 42,
+      "easyensembleclassifier__replacement": false,
+      "easyensembleclassifier__sampling_strategy": "auto",
+      "easyensembleclassifier__verbose": 0,
+      "easyensembleclassifier__warm_start": false
+    }
+  },
+  {
+    "stage": "external_2023_frozen_2019_fit",
+    "candidate": {
+      "name": "XGB_sqrt_weight",
+      "family": "XGBoost",
+      "weight_power": 0.5
+    },
+    "training_rows": 1511218,
+    "training_positives": 465,
+    "train_identity_sha256": "ab4cc0886c5f4e6d3f806800b0cb903f6a8ad3533a7490c7cd59f6a559363127",
+    "evaluation_identity_sha256": "545e629398ff8af1a7c5e5fc474d6cdbb91dc5006c78a96d9c597cf4fcf1f95d",
+    "fit_and_score_seconds": 42.00666803999047,
+    "imputation_medians": [
+      50.2169,
+      42.3354,
+      -0.04497417694284999,
+      -0.32362678636108283,
+      41.42715,
+      -11.0633,
+      0.04109440351191389,
+      6.7631,
+      0.0446
+    ],
+    "parameters": {
+      "memory": null,
+      "steps": [
+        [
+          "simpleimputer",
+          "SimpleImputer(keep_empty_features=True, strategy='median')"
+        ],
+        [
+          "xgbclassifier",
+          "XGBClassifier(base_score=None, booster=None, callbacks=None,\n              colsample_bylevel=None, colsample_bynode=None,\n              colsample_bytree=1.0, device='cpu', early_stopping_rounds=None,\n              enable_categorical=True, eval_metric='aucpr', feature_types=None,\n              feature_weights=None, gamma=None, grow_policy=None,\n              importance_type=None, interaction_constraints=None,\n              learning_rate=0.05, max_bin=1024, max_cat_threshold=None,\n              max_cat_to_onehot=None, max_delta_step=None, max_depth=3,\n              max_leaves=None, min_child_weight=1, missing=nan,\n              monotone_constraints=None, multi_strategy=None, n_estimators=300,\n              n_jobs=1, num_parallel_tree=None, ...)"
+        ]
+      ],
+      "transform_input": null,
+      "verbose": false,
+      "simpleimputer": "SimpleImputer(keep_empty_features=True, strategy='median')",
+      "xgbclassifier": "XGBClassifier(base_score=None, booster=None, callbacks=None,\n              colsample_bylevel=None, colsample_bynode=None,\n              colsample_bytree=1.0, device='cpu', early_stopping_rounds=None,\n              enable_categorical=True, eval_metric='aucpr', feature_types=None,\n              feature_weights=None, gamma=None, grow_policy=None,\n              importance_type=None, interaction_constraints=None,\n              learning_rate=0.05, max_bin=1024, max_cat_threshold=None,\n              max_cat_to_onehot=None, max_delta_step=None, max_depth=3,\n              max_leaves=None, min_child_weight=1, missing=nan,\n              monotone_constraints=None, multi_strategy=None, n_estimators=300,\n              n_jobs=1, num_parallel_tree=None, ...)",
+      "simpleimputer__add_indicator": false,
+      "simpleimputer__copy": true,
+      "simpleimputer__fill_value": null,
+      "simpleimputer__keep_empty_features": true,
+      "simpleimputer__missing_values": NaN,
+      "simpleimputer__strategy": "median",
+      "xgbclassifier__objective": "binary:logistic",
+      "xgbclassifier__base_score": null,
+      "xgbclassifier__booster": null,
+      "xgbclassifier__callbacks": null,
+      "xgbclassifier__colsample_bylevel": null,
+      "xgbclassifier__colsample_bynode": null,
+      "xgbclassifier__colsample_bytree": 1.0,
+      "xgbclassifier__device": "cpu",
+      "xgbclassifier__early_stopping_rounds": null,
+      "xgbclassifier__enable_categorical": true,
+      "xgbclassifier__eval_metric": "aucpr",
+      "xgbclassifier__feature_types": null,
+      "xgbclassifier__feature_weights": null,
+      "xgbclassifier__gamma": null,
+      "xgbclassifier__grow_policy": null,
+      "xgbclassifier__importance_type": null,
+      "xgbclassifier__interaction_constraints": null,
+      "xgbclassifier__learning_rate": 0.05,
+      "xgbclassifier__max_bin": 1024,
+      "xgbclassifier__max_cat_threshold": null,
+      "xgbclassifier__max_cat_to_onehot": null,
+      "xgbclassifier__max_delta_step": null,
+      "xgbclassifier__max_depth": 3,
+      "xgbclassifier__max_leaves": null,
+      "xgbclassifier__min_child_weight": 1,
+      "xgbclassifier__missing": NaN,
+      "xgbclassifier__monotone_constraints": null,
+      "xgbclassifier__multi_strategy": null,
+      "xgbclassifier__n_estimators": 300,
+      "xgbclassifier__n_jobs": 1,
+      "xgbclassifier__num_parallel_tree": null,
+      "xgbclassifier__random_state": 42,
+      "xgbclassifier__reg_alpha": 0.0,
+      "xgbclassifier__reg_lambda": 10.0,
+      "xgbclassifier__sampling_method": null,
+      "xgbclassifier__scale_pos_weight": 56.99939633711658,
+      "xgbclassifier__subsample": 1.0,
+      "xgbclassifier__tree_method": "hist",
+      "xgbclassifier__validate_parameters": null,
+      "xgbclassifier__verbosity": null
+    }
+  }
+]

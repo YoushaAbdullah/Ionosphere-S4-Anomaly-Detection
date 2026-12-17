@@ -1,0 +1,2057 @@
+{
+  "features": [
+    "L1 CNo",
+    "L2 CNo",
+    "Azimuth_sin",
+    "Azimuth_cos",
+    "Elevation",
+    "Average of Carrier divergence",
+    "TEC at TOW",
+    "Sigma of Carrier Divergence"
+  ],
+  "occ": {
+    "source_map": {
+      "LOF_BASE": "LOF|BASE",
+      "LOF_PCA": "LOF|PCA",
+      "LOF_GA": "LOF|GA_K10",
+      "LOF_C45": "LOF|C45_K10",
+      "OCSVM_BASE": "OCSVM|BASE",
+      "OCSVM_PCA": "OCSVM|PCA",
+      "OCSVM_GA": "OCSVM|GA_K100",
+      "OCSVM_C45": "OCSVM|C45_K100",
+      "IFOREST_BASE": "IFOREST|BASE",
+      "IFOREST_PCA": "IFOREST|PCA",
+      "IFOREST_GA": "IFOREST|GA_K100",
+      "IFOREST_C45": "IFOREST|C45_K50"
+    },
+    "ensembles": {
+      "HOMO_LOF_BASE__LOF_PCA": {
+        "family": "Homogeneous",
+        "members": [
+          "LOF_BASE",
+          "LOF_PCA"
+        ],
+        "design_family": "Homogeneous",
+        "base_algorithms": [
+          "LOF"
+        ],
+        "is_genuinely_heterogeneous": false
+      },
+      "HOMO_LOF_BASE__LOF_GA": {
+        "family": "Homogeneous",
+        "members": [
+          "LOF_BASE",
+          "LOF_GA"
+        ],
+        "design_family": "Homogeneous",
+        "base_algorithms": [
+          "LOF"
+        ],
+        "is_genuinely_heterogeneous": false
+      },
+      "HOMO_LOF_BASE__LOF_C45": {
+        "family": "Homogeneous",
+        "members": [
+          "LOF_BASE",
+          "LOF_C45"
+        ],
+        "design_family": "Homogeneous",
+        "base_algorithms": [
+          "LOF"
+        ],
+        "is_genuinely_heterogeneous": false
+      },
+      "HOMO_LOF_PCA__LOF_GA": {
+        "family": "Homogeneous",
+        "members": [
+          "LOF_PCA",
+          "LOF_GA"
+        ],
+        "design_family": "Homogeneous",
+        "base_algorithms": [
+          "LOF"
+        ],
+        "is_genuinely_heterogeneous": false
+      },
+      "HOMO_LOF_PCA__LOF_C45": {
+        "family": "Homogeneous",
+        "members": [
+          "LOF_PCA",
+          "LOF_C45"
+        ],
+        "design_family": "Homogeneous",
+        "base_algorithms": [
+          "LOF"
+        ],
+        "is_genuinely_heterogeneous": false
+      },
+      "HOMO_LOF_GA__LOF_C45": {
+        "family": "Homogeneous",
+        "members": [
+          "LOF_GA",
+          "LOF_C45"
+        ],
+        "design_family": "Homogeneous",
+        "base_algorithms": [
+          "LOF"
+        ],
+        "is_genuinely_heterogeneous": false
+      },
+      "HOMO_LOF_BASE__LOF_PCA__LOF_GA": {
+        "family": "Homogeneous",
+        "members": [
+          "LOF_BASE",
+          "LOF_PCA",
+          "LOF_GA"
+        ],
+        "design_family": "Homogeneous",
+        "base_algorithms": [
+          "LOF"
+        ],
+        "is_genuinely_heterogeneous": false
+      },
+      "HOMO_LOF_BASE__LOF_PCA__LOF_C45": {
+        "family": "Homogeneous",
+        "members": [
+          "LOF_BASE",
+          "LOF_PCA",
+          "LOF_C45"
+        ],
+        "design_family": "Homogeneous",
+        "base_algorithms": [
+          "LOF"
+        ],
+        "is_genuinely_heterogeneous": false
+      },
+      "HOMO_LOF_BASE__LOF_GA__LOF_C45": {
+        "family": "Homogeneous",
+        "members": [
+          "LOF_BASE",
+          "LOF_GA",
+          "LOF_C45"
+        ],
+        "design_family": "Homogeneous",
+        "base_algorithms": [
+          "LOF"
+        ],
+        "is_genuinely_heterogeneous": false
+      },
+      "HOMO_LOF_PCA__LOF_GA__LOF_C45": {
+        "family": "Homogeneous",
+        "members": [
+          "LOF_PCA",
+          "LOF_GA",
+          "LOF_C45"
+        ],
+        "design_family": "Homogeneous",
+        "base_algorithms": [
+          "LOF"
+        ],
+        "is_genuinely_heterogeneous": false
+      },
+      "HOMO_LOF_BASE__LOF_PCA__LOF_GA__LOF_C45": {
+        "family": "Homogeneous",
+        "members": [
+          "LOF_BASE",
+          "LOF_PCA",
+          "LOF_GA",
+          "LOF_C45"
+        ],
+        "design_family": "Homogeneous",
+        "base_algorithms": [
+          "LOF"
+        ],
+        "is_genuinely_heterogeneous": false
+      },
+      "HOMO_OCSVM_BASE__OCSVM_PCA": {
+        "family": "Homogeneous",
+        "members": [
+          "OCSVM_BASE",
+          "OCSVM_PCA"
+        ],
+        "design_family": "Homogeneous",
+        "base_algorithms": [
+          "OCSVM"
+        ],
+        "is_genuinely_heterogeneous": false
+      },
+      "HOMO_OCSVM_BASE__OCSVM_GA": {
+        "family": "Homogeneous",
+        "members": [
+          "OCSVM_BASE",
+          "OCSVM_GA"
+        ],
+        "design_family": "Homogeneous",
+        "base_algorithms": [
+          "OCSVM"
+        ],
+        "is_genuinely_heterogeneous": false
+      },
+      "HOMO_OCSVM_BASE__OCSVM_C45": {
+        "family": "Homogeneous",
+        "members": [
+          "OCSVM_BASE",
+          "OCSVM_C45"
+        ],
+        "design_family": "Homogeneous",
+        "base_algorithms": [
+          "OCSVM"
+        ],
+        "is_genuinely_heterogeneous": false
+      },
+      "HOMO_OCSVM_PCA__OCSVM_GA": {
+        "family": "Homogeneous",
+        "members": [
+          "OCSVM_PCA",
+          "OCSVM_GA"
+        ],
+        "design_family": "Homogeneous",
+        "base_algorithms": [
+          "OCSVM"
+        ],
+        "is_genuinely_heterogeneous": false
+      },
+      "HOMO_OCSVM_PCA__OCSVM_C45": {
+        "family": "Homogeneous",
+        "members": [
+          "OCSVM_PCA",
+          "OCSVM_C45"
+        ],
+        "design_family": "Homogeneous",
+        "base_algorithms": [
+          "OCSVM"
+        ],
+        "is_genuinely_heterogeneous": false
+      },
+      "HOMO_OCSVM_GA__OCSVM_C45": {
+        "family": "Homogeneous",
+        "members": [
+          "OCSVM_GA",
+          "OCSVM_C45"
+        ],
+        "design_family": "Homogeneous",
+        "base_algorithms": [
+          "OCSVM"
+        ],
+        "is_genuinely_heterogeneous": false
+      },
+      "HOMO_OCSVM_BASE__OCSVM_PCA__OCSVM_GA": {
+        "family": "Homogeneous",
+        "members": [
+          "OCSVM_BASE",
+          "OCSVM_PCA",
+          "OCSVM_GA"
+        ],
+        "design_family": "Homogeneous",
+        "base_algorithms": [
+          "OCSVM"
+        ],
+        "is_genuinely_heterogeneous": false
+      },
+      "HOMO_OCSVM_BASE__OCSVM_PCA__OCSVM_C45": {
+        "family": "Homogeneous",
+        "members": [
+          "OCSVM_BASE",
+          "OCSVM_PCA",
+          "OCSVM_C45"
+        ],
+        "design_family": "Homogeneous",
+        "base_algorithms": [
+          "OCSVM"
+        ],
+        "is_genuinely_heterogeneous": false
+      },
+      "HOMO_OCSVM_BASE__OCSVM_GA__OCSVM_C45": {
+        "family": "Homogeneous",
+        "members": [
+          "OCSVM_BASE",
+          "OCSVM_GA",
+          "OCSVM_C45"
+        ],
+        "design_family": "Homogeneous",
+        "base_algorithms": [
+          "OCSVM"
+        ],
+        "is_genuinely_heterogeneous": false
+      },
+      "HOMO_OCSVM_PCA__OCSVM_GA__OCSVM_C45": {
+        "family": "Homogeneous",
+        "members": [
+          "OCSVM_PCA",
+          "OCSVM_GA",
+          "OCSVM_C45"
+        ],
+        "design_family": "Homogeneous",
+        "base_algorithms": [
+          "OCSVM"
+        ],
+        "is_genuinely_heterogeneous": false
+      },
+      "HOMO_OCSVM_BASE__OCSVM_PCA__OCSVM_GA__OCSVM_C45": {
+        "family": "Homogeneous",
+        "members": [
+          "OCSVM_BASE",
+          "OCSVM_PCA",
+          "OCSVM_GA",
+          "OCSVM_C45"
+        ],
+        "design_family": "Homogeneous",
+        "base_algorithms": [
+          "OCSVM"
+        ],
+        "is_genuinely_heterogeneous": false
+      },
+      "HOMO_IFOREST_BASE__IFOREST_PCA": {
+        "family": "Homogeneous",
+        "members": [
+          "IFOREST_BASE",
+          "IFOREST_PCA"
+        ],
+        "design_family": "Homogeneous",
+        "base_algorithms": [
+          "IFOREST"
+        ],
+        "is_genuinely_heterogeneous": false
+      },
+      "HOMO_IFOREST_BASE__IFOREST_GA": {
+        "family": "Homogeneous",
+        "members": [
+          "IFOREST_BASE",
+          "IFOREST_GA"
+        ],
+        "design_family": "Homogeneous",
+        "base_algorithms": [
+          "IFOREST"
+        ],
+        "is_genuinely_heterogeneous": false
+      },
+      "HOMO_IFOREST_BASE__IFOREST_C45": {
+        "family": "Homogeneous",
+        "members": [
+          "IFOREST_BASE",
+          "IFOREST_C45"
+        ],
+        "design_family": "Homogeneous",
+        "base_algorithms": [
+          "IFOREST"
+        ],
+        "is_genuinely_heterogeneous": false
+      },
+      "HOMO_IFOREST_PCA__IFOREST_GA": {
+        "family": "Homogeneous",
+        "members": [
+          "IFOREST_PCA",
+          "IFOREST_GA"
+        ],
+        "design_family": "Homogeneous",
+        "base_algorithms": [
+          "IFOREST"
+        ],
+        "is_genuinely_heterogeneous": false
+      },
+      "HOMO_IFOREST_PCA__IFOREST_C45": {
+        "family": "Homogeneous",
+        "members": [
+          "IFOREST_PCA",
+          "IFOREST_C45"
+        ],
+        "design_family": "Homogeneous",
+        "base_algorithms": [
+          "IFOREST"
+        ],
+        "is_genuinely_heterogeneous": false
+      },
+      "HOMO_IFOREST_GA__IFOREST_C45": {
+        "family": "Homogeneous",
+        "members": [
+          "IFOREST_GA",
+          "IFOREST_C45"
+        ],
+        "design_family": "Homogeneous",
+        "base_algorithms": [
+          "IFOREST"
+        ],
+        "is_genuinely_heterogeneous": false
+      },
+      "HOMO_IFOREST_BASE__IFOREST_PCA__IFOREST_GA": {
+        "family": "Homogeneous",
+        "members": [
+          "IFOREST_BASE",
+          "IFOREST_PCA",
+          "IFOREST_GA"
+        ],
+        "design_family": "Homogeneous",
+        "base_algorithms": [
+          "IFOREST"
+        ],
+        "is_genuinely_heterogeneous": false
+      },
+      "HOMO_IFOREST_BASE__IFOREST_PCA__IFOREST_C45": {
+        "family": "Homogeneous",
+        "members": [
+          "IFOREST_BASE",
+          "IFOREST_PCA",
+          "IFOREST_C45"
+        ],
+        "design_family": "Homogeneous",
+        "base_algorithms": [
+          "IFOREST"
+        ],
+        "is_genuinely_heterogeneous": false
+      },
+      "HOMO_IFOREST_BASE__IFOREST_GA__IFOREST_C45": {
+        "family": "Homogeneous",
+        "members": [
+          "IFOREST_BASE",
+          "IFOREST_GA",
+          "IFOREST_C45"
+        ],
+        "design_family": "Homogeneous",
+        "base_algorithms": [
+          "IFOREST"
+        ],
+        "is_genuinely_heterogeneous": false
+      },
+      "HOMO_IFOREST_PCA__IFOREST_GA__IFOREST_C45": {
+        "family": "Homogeneous",
+        "members": [
+          "IFOREST_PCA",
+          "IFOREST_GA",
+          "IFOREST_C45"
+        ],
+        "design_family": "Homogeneous",
+        "base_algorithms": [
+          "IFOREST"
+        ],
+        "is_genuinely_heterogeneous": false
+      },
+      "HOMO_IFOREST_BASE__IFOREST_PCA__IFOREST_GA__IFOREST_C45": {
+        "family": "Homogeneous",
+        "members": [
+          "IFOREST_BASE",
+          "IFOREST_PCA",
+          "IFOREST_GA",
+          "IFOREST_C45"
+        ],
+        "design_family": "Homogeneous",
+        "base_algorithms": [
+          "IFOREST"
+        ],
+        "is_genuinely_heterogeneous": false
+      },
+      "HET_BASE_LOF_BASE__OCSVM_BASE": {
+        "family": "Heterogeneous",
+        "members": [
+          "LOF_BASE",
+          "OCSVM_BASE"
+        ],
+        "design_family": "Heterogeneous",
+        "base_algorithms": [
+          "LOF",
+          "OCSVM"
+        ],
+        "is_genuinely_heterogeneous": true
+      },
+      "HET_BASE_LOF_BASE__IFOREST_BASE": {
+        "family": "Heterogeneous",
+        "members": [
+          "LOF_BASE",
+          "IFOREST_BASE"
+        ],
+        "design_family": "Heterogeneous",
+        "base_algorithms": [
+          "IFOREST",
+          "LOF"
+        ],
+        "is_genuinely_heterogeneous": true
+      },
+      "HET_BASE_OCSVM_BASE__IFOREST_BASE": {
+        "family": "Heterogeneous",
+        "members": [
+          "OCSVM_BASE",
+          "IFOREST_BASE"
+        ],
+        "design_family": "Heterogeneous",
+        "base_algorithms": [
+          "IFOREST",
+          "OCSVM"
+        ],
+        "is_genuinely_heterogeneous": true
+      },
+      "HET_BASE_LOF_BASE__OCSVM_BASE__IFOREST_BASE": {
+        "family": "Heterogeneous",
+        "members": [
+          "LOF_BASE",
+          "OCSVM_BASE",
+          "IFOREST_BASE"
+        ],
+        "design_family": "Heterogeneous",
+        "base_algorithms": [
+          "IFOREST",
+          "LOF",
+          "OCSVM"
+        ],
+        "is_genuinely_heterogeneous": true
+      },
+      "HET_SHARED_PCA": {
+        "family": "Heterogeneous",
+        "members": [
+          "LOF_PCA",
+          "OCSVM_PCA",
+          "IFOREST_PCA"
+        ],
+        "design_family": "Heterogeneous",
+        "base_algorithms": [
+          "IFOREST",
+          "LOF",
+          "OCSVM"
+        ],
+        "is_genuinely_heterogeneous": true
+      },
+      "HET_SHARED_GA": {
+        "family": "Heterogeneous",
+        "members": [
+          "LOF_GA",
+          "OCSVM_GA",
+          "IFOREST_GA"
+        ],
+        "design_family": "Heterogeneous",
+        "base_algorithms": [
+          "IFOREST",
+          "LOF",
+          "OCSVM"
+        ],
+        "is_genuinely_heterogeneous": true
+      },
+      "HET_SHARED_C45": {
+        "family": "Heterogeneous",
+        "members": [
+          "LOF_C45",
+          "OCSVM_C45",
+          "IFOREST_C45"
+        ],
+        "design_family": "Heterogeneous",
+        "base_algorithms": [
+          "IFOREST",
+          "LOF",
+          "OCSVM"
+        ],
+        "is_genuinely_heterogeneous": true
+      },
+      "HET_BEST_PER_ALGORITHM": {
+        "family": "Heterogeneous",
+        "members": [
+          "LOF_BASE",
+          "OCSVM_GA",
+          "IFOREST_GA"
+        ],
+        "design_family": "Heterogeneous",
+        "base_algorithms": [
+          "IFOREST",
+          "LOF",
+          "OCSVM"
+        ],
+        "is_genuinely_heterogeneous": true
+      },
+      "HET_TOP_02": {
+        "family": "Top-N (single base algorithm)",
+        "members": [
+          "IFOREST_GA",
+          "IFOREST_C45"
+        ],
+        "design_family": "Heterogeneous",
+        "base_algorithms": [
+          "IFOREST"
+        ],
+        "is_genuinely_heterogeneous": false
+      },
+      "HET_TOP_03": {
+        "family": "Top-N (single base algorithm)",
+        "members": [
+          "IFOREST_GA",
+          "IFOREST_C45",
+          "IFOREST_BASE"
+        ],
+        "design_family": "Heterogeneous",
+        "base_algorithms": [
+          "IFOREST"
+        ],
+        "is_genuinely_heterogeneous": false
+      },
+      "HET_TOP_04": {
+        "family": "Heterogeneous",
+        "members": [
+          "IFOREST_GA",
+          "IFOREST_C45",
+          "IFOREST_BASE",
+          "OCSVM_GA"
+        ],
+        "design_family": "Heterogeneous",
+        "base_algorithms": [
+          "IFOREST",
+          "OCSVM"
+        ],
+        "is_genuinely_heterogeneous": true
+      },
+      "HET_TOP_05": {
+        "family": "Heterogeneous",
+        "members": [
+          "IFOREST_GA",
+          "IFOREST_C45",
+          "IFOREST_BASE",
+          "OCSVM_GA",
+          "OCSVM_PCA"
+        ],
+        "design_family": "Heterogeneous",
+        "base_algorithms": [
+          "IFOREST",
+          "OCSVM"
+        ],
+        "is_genuinely_heterogeneous": true
+      },
+      "HET_TOP_06": {
+        "family": "Heterogeneous",
+        "members": [
+          "IFOREST_GA",
+          "IFOREST_C45",
+          "IFOREST_BASE",
+          "OCSVM_GA",
+          "OCSVM_PCA",
+          "OCSVM_BASE"
+        ],
+        "design_family": "Heterogeneous",
+        "base_algorithms": [
+          "IFOREST",
+          "OCSVM"
+        ],
+        "is_genuinely_heterogeneous": true
+      },
+      "HET_TOP_07": {
+        "family": "Heterogeneous",
+        "members": [
+          "IFOREST_GA",
+          "IFOREST_C45",
+          "IFOREST_BASE",
+          "OCSVM_GA",
+          "OCSVM_PCA",
+          "OCSVM_BASE",
+          "OCSVM_C45"
+        ],
+        "design_family": "Heterogeneous",
+        "base_algorithms": [
+          "IFOREST",
+          "OCSVM"
+        ],
+        "is_genuinely_heterogeneous": true
+      },
+      "HET_TOP_08": {
+        "family": "Heterogeneous",
+        "members": [
+          "IFOREST_GA",
+          "IFOREST_C45",
+          "IFOREST_BASE",
+          "OCSVM_GA",
+          "OCSVM_PCA",
+          "OCSVM_BASE",
+          "OCSVM_C45",
+          "IFOREST_PCA"
+        ],
+        "design_family": "Heterogeneous",
+        "base_algorithms": [
+          "IFOREST",
+          "OCSVM"
+        ],
+        "is_genuinely_heterogeneous": true
+      },
+      "HET_TOP_09": {
+        "family": "Heterogeneous",
+        "members": [
+          "IFOREST_GA",
+          "IFOREST_C45",
+          "IFOREST_BASE",
+          "OCSVM_GA",
+          "OCSVM_PCA",
+          "OCSVM_BASE",
+          "OCSVM_C45",
+          "IFOREST_PCA",
+          "LOF_BASE"
+        ],
+        "design_family": "Heterogeneous",
+        "base_algorithms": [
+          "IFOREST",
+          "LOF",
+          "OCSVM"
+        ],
+        "is_genuinely_heterogeneous": true
+      },
+      "HET_TOP_10": {
+        "family": "Heterogeneous",
+        "members": [
+          "IFOREST_GA",
+          "IFOREST_C45",
+          "IFOREST_BASE",
+          "OCSVM_GA",
+          "OCSVM_PCA",
+          "OCSVM_BASE",
+          "OCSVM_C45",
+          "IFOREST_PCA",
+          "LOF_BASE",
+          "LOF_C45"
+        ],
+        "design_family": "Heterogeneous",
+        "base_algorithms": [
+          "IFOREST",
+          "LOF",
+          "OCSVM"
+        ],
+        "is_genuinely_heterogeneous": true
+      },
+      "HET_TOP_11": {
+        "family": "Heterogeneous",
+        "members": [
+          "IFOREST_GA",
+          "IFOREST_C45",
+          "IFOREST_BASE",
+          "OCSVM_GA",
+          "OCSVM_PCA",
+          "OCSVM_BASE",
+          "OCSVM_C45",
+          "IFOREST_PCA",
+          "LOF_BASE",
+          "LOF_C45",
+          "LOF_GA"
+        ],
+        "design_family": "Heterogeneous",
+        "base_algorithms": [
+          "IFOREST",
+          "LOF",
+          "OCSVM"
+        ],
+        "is_genuinely_heterogeneous": true
+      },
+      "HET_TOP_12": {
+        "family": "Heterogeneous",
+        "members": [
+          "IFOREST_GA",
+          "IFOREST_C45",
+          "IFOREST_BASE",
+          "OCSVM_GA",
+          "OCSVM_PCA",
+          "OCSVM_BASE",
+          "OCSVM_C45",
+          "IFOREST_PCA",
+          "LOF_BASE",
+          "LOF_C45",
+          "LOF_GA",
+          "LOF_PCA"
+        ],
+        "design_family": "Heterogeneous",
+        "base_algorithms": [
+          "IFOREST",
+          "LOF",
+          "OCSVM"
+        ],
+        "is_genuinely_heterogeneous": true
+      },
+      "PAPER_REPORTED_TRIO": {
+        "family": "Paper reported example",
+        "members": [
+          "LOF_BASE",
+          "LOF_C45",
+          "IFOREST_C45"
+        ],
+        "design_family": "Paper reported example",
+        "base_algorithms": [
+          "IFOREST",
+          "LOF"
+        ],
+        "is_genuinely_heterogeneous": true
+      }
+    },
+    "thresholds": {
+      "LOF_BASE": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9017195754634424,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9017195754634424,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9680549692186201,
+          "operator": ">="
+        }
+      },
+      "LOF_PCA": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9643831564731942,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9643831564731942,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9729841081799907,
+          "operator": ">="
+        }
+      },
+      "LOF_GA": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9658450327913837,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9340832354407251,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9691322499549527,
+          "operator": ">="
+        }
+      },
+      "LOF_C45": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.966959987362714,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.966959987362714,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9696523706543226,
+          "operator": ">="
+        }
+      },
+      "OCSVM_BASE": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9252268152945218,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9232739723776209,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9278885554936606,
+          "operator": ">="
+        }
+      },
+      "OCSVM_PCA": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9171998081066358,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9167870583045111,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9172019777487797,
+          "operator": ">="
+        }
+      },
+      "OCSVM_GA": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.925062782451032,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9241950212969499,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9269932444748236,
+          "operator": ">="
+        }
+      },
+      "OCSVM_C45": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9231917968201857,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9231917968201857,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9276312080172723,
+          "operator": ">="
+        }
+      },
+      "IFOREST_BASE": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.8975616944286569,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.8760272231735429,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9023179217822717,
+          "operator": ">="
+        }
+      },
+      "IFOREST_PCA": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9225272705845262,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9225272705845262,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9235481789561671,
+          "operator": ">="
+        }
+      },
+      "IFOREST_GA": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.90044126945943,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.8956219725413315,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9048390250778641,
+          "operator": ">="
+        }
+      },
+      "IFOREST_C45": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.922894233616302,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.8786015289145543,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9068840677614992,
+          "operator": ">="
+        }
+      },
+      "HOMO_LOF_BASE__LOF_PCA": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9394160582723735,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9394160582723735,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9647545766924367,
+          "operator": ">="
+        }
+      },
+      "HOMO_LOF_BASE__LOF_GA": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9253504012404041,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.8702609627035782,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9642487731784745,
+          "operator": ">="
+        }
+      },
+      "HOMO_LOF_BASE__LOF_C45": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9398316958955488,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9398316958955488,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9670760397238475,
+          "operator": ">="
+        }
+      },
+      "HOMO_LOF_PCA__LOF_GA": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9722553299933437,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9495195302341755,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9612656771500941,
+          "operator": ">="
+        }
+      },
+      "HOMO_LOF_PCA__LOF_C45": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9691511685036321,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9691511685036321,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9639287175801506,
+          "operator": ">="
+        }
+      },
+      "HOMO_LOF_GA__LOF_C45": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9681094303131128,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9243457588496893,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9661845023247718,
+          "operator": ">="
+        }
+      },
+      "HOMO_LOF_BASE__LOF_PCA__LOF_GA": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9436354518032957,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.8944399012755895,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9601487729151411,
+          "operator": ">="
+        }
+      },
+      "HOMO_LOF_BASE__LOF_PCA__LOF_C45": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9511364165671475,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9511364165671475,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9626846421476044,
+          "operator": ">="
+        }
+      },
+      "HOMO_LOF_BASE__LOF_GA__LOF_C45": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9657953350801446,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9327021403439412,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9641030306760443,
+          "operator": ">="
+        }
+      },
+      "HOMO_LOF_PCA__LOF_GA__LOF_C45": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9614038909787638,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9500178901076533,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9608383543904102,
+          "operator": ">="
+        }
+      },
+      "HOMO_LOF_BASE__LOF_PCA__LOF_GA__LOF_C45": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9498296464076175,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9498296464076175,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9599780937800562,
+          "operator": ">="
+        }
+      },
+      "HOMO_OCSVM_BASE__OCSVM_PCA": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9214812986930636,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9192539461940233,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9221842667846654,
+          "operator": ">="
+        }
+      },
+      "HOMO_OCSVM_BASE__OCSVM_GA": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9253218117740609,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9253218117740609,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9263613285669526,
+          "operator": ">="
+        }
+      },
+      "HOMO_OCSVM_BASE__OCSVM_C45": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9248434969844839,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9248434969844839,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.927780053884639,
+          "operator": ">="
+        }
+      },
+      "HOMO_OCSVM_PCA__OCSVM_GA": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9211988681488488,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9190003015178321,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9215451685179904,
+          "operator": ">="
+        }
+      },
+      "HOMO_OCSVM_PCA__OCSVM_C45": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9208685708106519,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9208685708106519,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9220950876881167,
+          "operator": ">="
+        }
+      },
+      "HOMO_OCSVM_GA__OCSVM_C45": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9247688739004563,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9247688739004563,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.926505090035422,
+          "operator": ">="
+        }
+      },
+      "HOMO_OCSVM_BASE__OCSVM_PCA__OCSVM_GA": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9223259375214438,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9223259375214438,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9228787987862345,
+          "operator": ">="
+        }
+      },
+      "HOMO_OCSVM_BASE__OCSVM_PCA__OCSVM_C45": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9222910677040429,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9214658302477403,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9238999050991805,
+          "operator": ">="
+        }
+      },
+      "HOMO_OCSVM_BASE__OCSVM_GA__OCSVM_C45": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.925257997763597,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9247784080611877,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9262607726443295,
+          "operator": ">="
+        }
+      },
+      "HOMO_OCSVM_PCA__OCSVM_GA__OCSVM_C45": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9221203979936613,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9221203979936613,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9228961224770902,
+          "operator": ">="
+        }
+      },
+      "HOMO_OCSVM_BASE__OCSVM_PCA__OCSVM_GA__OCSVM_C45": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9227670561022696,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9225176316281997,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9236039026261497,
+          "operator": ">="
+        }
+      },
+      "HOMO_IFOREST_BASE__IFOREST_PCA": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9063920329657068,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.8911877362359095,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9070016066303571,
+          "operator": ">="
+        }
+      },
+      "HOMO_IFOREST_BASE__IFOREST_GA": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.8961576092830468,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.8780243312782458,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9021282912991319,
+          "operator": ">="
+        }
+      },
+      "HOMO_IFOREST_BASE__IFOREST_C45": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.8733646927309979,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.8733646927309979,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.902582527215576,
+          "operator": ">="
+        }
+      },
+      "HOMO_IFOREST_PCA__IFOREST_GA": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9081843479896075,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9055747029167949,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9096078215936215,
+          "operator": ">="
+        }
+      },
+      "HOMO_IFOREST_PCA__IFOREST_C45": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9160732120947078,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.8919308018653078,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9094992188060308,
+          "operator": ">="
+        }
+      },
+      "HOMO_IFOREST_GA__IFOREST_C45": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9024228166071662,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.8725469432595567,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9041866706195453,
+          "operator": ">="
+        }
+      },
+      "HOMO_IFOREST_BASE__IFOREST_PCA__IFOREST_GA": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9034508832093177,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.8981404384254055,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9047818040910248,
+          "operator": ">="
+        }
+      },
+      "HOMO_IFOREST_BASE__IFOREST_PCA__IFOREST_C45": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9132205940434553,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.8919938212933243,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9048551628234409,
+          "operator": ">="
+        }
+      },
+      "HOMO_IFOREST_BASE__IFOREST_GA__IFOREST_C45": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.8739949289460984,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.8739949289460984,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9023338719895666,
+          "operator": ">="
+        }
+      },
+      "HOMO_IFOREST_PCA__IFOREST_GA__IFOREST_C45": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9093380112802162,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.8996140249630171,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9061533723126995,
+          "operator": ">="
+        }
+      },
+      "HOMO_IFOREST_BASE__IFOREST_PCA__IFOREST_GA__IFOREST_C45": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.8936609878911312,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.8936609878911312,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9038689673010336,
+          "operator": ">="
+        }
+      },
+      "HET_BASE_LOF_BASE__OCSVM_BASE": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9295235472958974,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9295235472958974,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9437158557719573,
+          "operator": ">="
+        }
+      },
+      "HET_BASE_LOF_BASE__IFOREST_BASE": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.8930082340236629,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.8656498791934698,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9034281754482997,
+          "operator": ">="
+        }
+      },
+      "HET_BASE_OCSVM_BASE__IFOREST_BASE": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9127334016625135,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.8926852514532699,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9099445409787087,
+          "operator": ">="
+        }
+      },
+      "HET_BASE_LOF_BASE__OCSVM_BASE__IFOREST_BASE": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9038657697148053,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.8926850901306684,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.908578519152665,
+          "operator": ">="
+        }
+      },
+      "HET_SHARED_PCA": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9255134547963152,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9217275292038231,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9189270094822592,
+          "operator": ">="
+        }
+      },
+      "HET_SHARED_GA": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9213943191939068,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9156757293273076,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.908648856687784,
+          "operator": ">="
+        }
+      },
+      "HET_SHARED_C45": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9088335116513093,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9070687153843413,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9099522069429202,
+          "operator": ">="
+        }
+      },
+      "HET_BEST_PER_ALGORITHM": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9168080725474742,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9077538070493755,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9092326965552725,
+          "operator": ">="
+        }
+      },
+      "HET_TOP_02": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9024228166071662,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.8725469432595567,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9041866706195453,
+          "operator": ">="
+        }
+      },
+      "HET_TOP_03": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.8739949289460984,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.8739949289460984,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9023338719895666,
+          "operator": ">="
+        }
+      },
+      "HET_TOP_04": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.8904643306838492,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.8904643306838492,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9056763812314751,
+          "operator": ">="
+        }
+      },
+      "HET_TOP_05": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.8952678724906731,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.8952678724906731,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9068570085573467,
+          "operator": ">="
+        }
+      },
+      "HET_TOP_06": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.8985374399039724,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.8964608003580866,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9091146911270895,
+          "operator": ">="
+        }
+      },
+      "HET_TOP_07": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9004055849518898,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9004055849518898,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9107795175628167,
+          "operator": ">="
+        }
+      },
+      "HET_TOP_08": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9022473446674312,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.900819430005773,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9110541165654467,
+          "operator": ">="
+        }
+      },
+      "HET_TOP_09": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9042467307682627,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.8882460923168198,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9017638203765237,
+          "operator": ">="
+        }
+      },
+      "HET_TOP_10": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9058623896248351,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.896228473595514,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9013889010792716,
+          "operator": ">="
+        }
+      },
+      "HET_TOP_11": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.910023079928605,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.8988243447077306,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9003612074543658,
+          "operator": ">="
+        }
+      },
+      "HET_TOP_12": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9042823911411282,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9042823911411282,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9001475901484826,
+          "operator": ">="
+        }
+      },
+      "PAPER_REPORTED_TRIO": {
+        "Paper_0.5": {
+          "threshold": 0.5,
+          "operator": ">"
+        },
+        "CV_F1": {
+          "threshold": 0.9289011776920386,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9211088330471814,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9189325723581223,
+          "operator": ">="
+        }
+      }
+    },
+    "paper_auc_champion": "HET_TOP_02",
+    "detection_f1_champion": "HET_SHARED_GA",
+    "study_iii_family_champions": {
+      "Single OCC": "IFOREST_GA",
+      "Homogeneous": "HOMO_IFOREST_GA__IFOREST_C45",
+      "Heterogeneous": "HET_TOP_04"
+    },
+    "selection_data": "pooled predictions from five expanding development folds",
+    "selection_warning": "CV used for selection; final holdout is the evaluation set"
+  },
+  "supervised": {
+    "selected": [
+      {
+        "name": "XGB_sqrt_weight",
+        "family": "XGBoost",
+        "weight_power": 0.5
+      },
+      {
+        "name": "BRF_sqrt_features",
+        "family": "BalancedRandomForest",
+        "max_features": "sqrt"
+      },
+      {
+        "name": "Easy_depth2",
+        "family": "EasyEnsemble",
+        "depth": 2
+      },
+      {
+        "family": "LogisticRegression",
+        "name": "Logistic_balanced"
+      }
+    ],
+    "thresholds": {
+      "XGB_sqrt_weight": {
+        "Score_0.5": {
+          "threshold": 0.5,
+          "operator": ">="
+        },
+        "CV_F1": {
+          "threshold": 0.8521427512168884,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.7361503839492798,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.5997278690338136,
+          "operator": ">="
+        }
+      },
+      "BRF_sqrt_features": {
+        "Score_0.5": {
+          "threshold": 0.5,
+          "operator": ">="
+        },
+        "CV_F1": {
+          "threshold": 0.9933333333333333,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.98,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9700000000000001,
+          "operator": ">="
+        }
+      },
+      "Easy_depth2": {
+        "Score_0.5": {
+          "threshold": 0.5,
+          "operator": ">="
+        },
+        "CV_F1": {
+          "threshold": 0.7254534497341553,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.6925244769875054,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.7245326979251957,
+          "operator": ">="
+        }
+      },
+      "Logistic_balanced": {
+        "Score_0.5": {
+          "threshold": 0.5,
+          "operator": ">="
+        },
+        "CV_F1": {
+          "threshold": 0.9777885982692265,
+          "operator": ">="
+        },
+        "CV_F2": {
+          "threshold": 0.9657582017338104,
+          "operator": ">="
+        },
+        "CV_FPR_0.1pct": {
+          "threshold": 0.9938629561961428,
+          "operator": ">="
+        }
+      }
+    },
+    "config": {
+      "seed": 42,
+      "folds": 5,
+      "threads": 1,
+      "bootstrap_replicates": 1000,
+      "fpr_budget": 0.001
+    }
+  }
+}

@@ -25,7 +25,7 @@ The unified workflow also includes the five-fold 2017 score-fusion analysis
 and the 2017-to-2023 calendar-matched comparison. Each uses its own
 chronological protocol.
 
-The **[comparative manuscript and frozen 2023 evaluation](https://github.com/YoushaAbdullah/Ionosphere-S4-Anomaly-Detection/blob/624d495058ea17897d62a8c196365f876983ccd3/Q4%20Paper%20Code/S4_Comparative_Manuscript/README.md)**
+The **[comparative manuscript and frozen 2023 evaluation](Scintillation%20Detection/S4_Comparative_Manuscript/README.md)**
 keeps the cross-year analysis, editable paper draft, five research concepts,
 scientific figures and external-validation audit together in a separate directory.
 It imports the 2019 choices without changing either original experiment.

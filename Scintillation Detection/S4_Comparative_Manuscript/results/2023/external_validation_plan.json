@@ -1,0 +1,14 @@
+{
+  "status": "frozen_before_2023_preparation_or_scoring",
+  "test_file": "2023.zip",
+  "dataverse_file_id": 213434,
+  "sha256": "e94111f1168f09e613d42c59544b1563be7f5687e2fb07fdcd8358abdd2df4ee",
+  "bytes": 117747907,
+  "reason": "later-year external temporal validation in solar cycle 25; compare positive coverage with 2019 after freezing, without selecting by model performance",
+  "training": "original 2019 development rows only; historical 2019 final rows excluded",
+  "OCC_selection": "frozen 2019 source_map, ensembles and thresholds",
+  "supervised_selection": "frozen 2019 three representatives and all four thresholds",
+  "features": "same nine, including Corrected_S4",
+  "no_retuning": true,
+  "reference": "Corrected_S4 >= .20; not independent physical truth"
+}
